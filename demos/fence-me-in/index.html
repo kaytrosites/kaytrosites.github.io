@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Fence Me In · Sample design by TROSTsites</title>
+<meta name="description" content="A sample website design for Fence Me In, made by TROSTsites. Not affiliated with Fence Me In.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../../assets/vendor/lenis.css">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html,body{background:#0e0d0c}
+:root{
+  --bg:#0e0d0c;--ink:#f3efe7;--mute:rgba(243,239,231,.62);--faint:rgba(243,239,231,.14);
+  --paper:#f3efe7;--paper-ink:#151310;--accent:#3f9a57;--accent-ink:#ffffff;--accent-dk:color-mix(in srgb,var(--accent) 78%,#000);
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55}
+::selection{background:color-mix(in srgb,var(--accent) 35%,transparent)}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 48px}
+
+/* Demo notice */
+.demo{position:relative;z-index:20;background:var(--paper);color:var(--paper-ink);font-size:13px;text-align:center;padding:9px 16px;font-weight:500}
+.demo a{text-decoration:underline;text-underline-offset:2px}
+
+/* Hero */
+.hero{position:relative;min-height:calc(100svh - 38px);display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.ghost{position:absolute;right:-2vw;bottom:-6vw;font-family:Anton,sans-serif;font-size:36vw;line-height:.8;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(243,239,231,.07);z-index:-1;user-select:none;white-space:nowrap}
+.roofs{position:absolute;left:0;right:0;bottom:0;height:40%;z-index:-1;opacity:.55}
+.roofs path{fill:none;stroke:rgba(243,239,231,.09);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.roofs .lit{stroke:var(--accent);stroke-width:2}
+nav{display:flex;align-items:center;justify-content:space-between;padding:26px 48px}
+.mark{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:-.01em;font-size:16px}
+.mark svg{width:34px;height:34px}
+.navlinks{display:flex;gap:34px;font-size:14px;color:var(--mute)}
+.navlinks a:hover{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:10px;border-radius:99px;font-weight:600;font-size:14px;padding:12px 22px;transition:transform .2s var(--ease),background .2s}
+.pill:active{transform:scale(.97)}
+.pill-solid{background:var(--accent);color:var(--accent-ink)}
+.pill-solid:hover{background:color-mix(in srgb,var(--accent) 88%,#fff)}
+.pill-ghost{border:1px solid var(--faint);color:var(--ink)}
+.pill-ghost:hover{background:rgba(243,239,231,.06)}
+.pill svg{width:16px;height:16px}
+.hero-body{margin-top:auto;padding:0 48px 64px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:56px;align-items:end}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-bottom:22px}
+.eyebrow:before{content:"";width:32px;height:1px;background:var(--accent)}
+h1{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(54px,7.2vw,118px);line-height:.9;letter-spacing:-.015em}
+h1 .line>span{white-space:nowrap}
+h1 .soft{color:var(--mute)}
+.side{display:flex;flex-direction:column;gap:22px;padding-bottom:10px}
+.side p{color:var(--mute);font-size:16px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.rate{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute)}
+.stars{display:flex;gap:2px;color:var(--accent)}
+.stars svg{width:15px;height:15px}
+
+/* Fact strip */
+.strip{border-top:1px solid var(--faint);border-bottom:1px solid var(--faint)}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.strip li{padding:26px 48px;border-right:1px solid var(--faint)}
+.strip li:last-child{border-right:0}
+.strip b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:34px;letter-spacing:-.01em;line-height:1.1}
+.strip small{font-size:13px;color:var(--mute)}
+
+/* Sections */
+section{padding:136px 0}
+.label{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;font-weight:600}
+h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,5.6vw,80px);line-height:.95;letter-spacing:-.01em;max-width:14ch}
+.lede{color:var(--mute);max-width:30rem;margin-top:22px;font-size:17px}
+
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--faint);border:1px solid var(--faint);margin-top:72px}
+.svc{background:var(--bg);padding:38px 34px 42px;min-height:250px;display:flex;flex-direction:column;transition:background .25s}
+.svc:hover{background:#171513}
+.svc .n{font-size:12px;letter-spacing:.2em;color:var(--mute)}
+.svc svg{width:36px;height:36px;margin:30px 0 22px;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:20px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
+.svc p{color:var(--mute);font-size:15px;max-width:32ch}
+.svc.cta-card{background:var(--accent);color:var(--accent-ink);justify-content:space-between}
+.svc.cta-card:hover{background:color-mix(in srgb,var(--accent) 90%,#fff)}
+.svc.cta-card h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:34px;line-height:1;letter-spacing:0}
+.svc.cta-card p{opacity:.85}
+
+/* Paper sheet */
+.sheet{background:var(--paper);color:var(--paper-ink);border-radius:48px 48px 0 0;position:relative;z-index:2}
+.sheet .label{color:var(--accent-dk)}
+.sheet .lede{color:rgba(21,19,16,.65)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:72px;counter-reset:s}
+.step{border-top:2px solid var(--paper-ink);padding-top:24px}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:Anton,sans-serif;font-size:56px;line-height:1;display:block;margin-bottom:18px;color:var(--accent-dk)}
+.step h3{font-size:20px;font-weight:600;margin-bottom:8px;letter-spacing:-.01em}
+.step p{color:rgba(21,19,16,.68);font-size:15px;max-width:34ch}
+
+.proof{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center;margin-top:128px;padding-top:96px;border-top:1px solid rgba(21,19,16,.14)}
+.big{font-family:Anton,sans-serif;font-size:clamp(110px,16vw,220px);line-height:.8;letter-spacing:-.02em}
+.big sup{font-size:.28em;vertical-align:top;position:relative;top:.25em;margin-left:6px}
+.proof .stars{margin:22px 0 10px}
+.proof .stars svg{width:24px;height:24px;color:var(--accent-dk)}
+blockquote{font-size:clamp(22px,2.4vw,30px);line-height:1.3;letter-spacing:-.015em;font-weight:500}
+blockquote footer{margin-top:18px;font-size:14px;color:rgba(21,19,16,.6);font-weight:400;letter-spacing:0}
+
+/* Area + final CTA */
+.area{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.towns{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.towns li{border:1px solid var(--faint);border-radius:99px;padding:9px 18px;font-size:14px;color:var(--mute)}
+.final{padding:0 0 120px}
+.final-card{border-radius:40px;background:var(--accent);color:var(--accent-ink);padding:88px 72px;display:flex;justify-content:space-between;align-items:flex-end;gap:48px;flex-wrap:wrap;position:relative;overflow:hidden}
+.final-card h2{color:inherit;max-width:12ch}
+.phone{font-family:Anton,sans-serif;font-size:clamp(40px,5vw,72px);line-height:1;letter-spacing:-.01em;display:block}
+.phone:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.final-card small{display:block;margin-top:12px;font-size:14px;opacity:.82}
+footer.site{border-top:1px solid var(--faint);padding:32px 0 44px;font-size:13px;color:var(--mute)}
+footer.site .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+
+/* Entrance */
+h1 .line{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+h1 .line>span{display:block}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+@media (prefers-reduced-motion:reduce){
+  .roofs .lit{animation:none;stroke-dashoffset:0}
+}
+@media (max-width:980px){
+  .hero-body{grid-template-columns:1fr;gap:28px}
+  .services{grid-template-columns:1fr 1fr}
+  .proof,.area{grid-template-columns:1fr;gap:48px}
+  .strip ul{grid-template-columns:1fr 1fr}
+  .strip li:nth-child(2){border-right:0}
+  .strip li:nth-child(-n+2){border-bottom:1px solid var(--faint)}
+}
+@media (max-width:680px){
+  .wrap,nav,.hero-body{padding-left:20px;padding-right:20px}
+  .navlinks{display:none}
+  nav .pill{padding:10px 16px}
+  .hero-body{padding-bottom:40px}
+  h1 .line>span{white-space:normal}
+  .strip li{padding:20px}
+  .strip b{font-size:26px}
+  section{padding:96px 0}
+  .services,.steps{grid-template-columns:1fr}
+  .steps{gap:36px}
+  .sheet{border-radius:32px 32px 0 0}
+  .final-card{padding:56px 28px;border-radius:28px}
+  .ctas .pill{flex:1 1 100%;justify-content:center}
+}
+
+.demo .fine{opacity:.7}
+.step:before{color:var(--accent-dk)}
+.big small{display:block;font-family:Inter,sans-serif;font-size:15px;letter-spacing:0;margin-top:14px;color:rgba(21,19,16,.6)}
+</style>
+</head>
+<body>
+<div class="demo">Sample design by <a href="https://kaytrosites.github.io/">TROSTsites</a> for Fence Me In. Not affiliated with or published by Fence Me In. <span class="fine">Details shown are examples to confirm.</span></div>
+
+<header class="hero">
+  <div class="ghost" aria-hidden="true">FENCE</div>
+  <svg class="roofs" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 330 L1440 330"/><path d="M0 370 L1440 370"/>
+    <path d="M40 400 L40 240"/><path d="M130 400 L130 252"/><path d="M220 400 L220 264"/><path d="M310 400 L310 276"/><path d="M400 400 L400 288"/><path d="M490 400 L490 300"/><path d="M580 400 L580 228"/><path d="M670 400 L670 240"/><path d="M760 400 L760 252"/><path d="M850 400 L850 264"/><path d="M940 400 L940 276"/><path d="M1030 400 L1030 288"/><path d="M1120 400 L1120 300"/><path d="M1210 400 L1210 228"/><path d="M1300 400 L1300 240"/><path d="M1390 400 L1390 252"/>
+    <path class="lit" d="M1060 400 L1060 250 L1440 250"/>
+  </svg>
+  <nav>
+    <a class="mark" href="#" aria-label="Fence Me In">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#3f9a57"/><g transform="translate(-0 -0)"><path d="M10 26V13l2.5-3 2.5 3v13M19 26V13l2.5-3 2.5 3v13M8 16.5h18M8 22h18" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round"/></g></svg>
+      Fence Me In
+    </a>
+    <div class="navlinks"><a href="#services">Services</a><a href="#process">How it works</a><a href="#reviews">Reviews</a><a href="#area">Service area</a></div>
+    <a class="pill pill-solid" href="tel:+16197883992">Call for a quote</a>
+  </nav>
+  <div class="hero-body">
+    <div>
+      <div class="eyebrow">San Diego County fence builder · 15+ years</div>
+      <h1><span class="line"><span>Vinyl. Wood. Iron.</span></span><span class="line"><span class="soft">Built right,</span></span><span class="line"><span>built to last.</span></span></h1>
+    </div>
+    <div class="side">
+      <p>Residential and commercial fences, gates and pool fencing across San Diego County. Licensed, bonded and insured, with free estimates.</p>
+      <div class="ctas">
+        <a class="pill pill-solid" href="tel:+16197883992"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(619) 788-3992</a>
+        <a class="pill pill-ghost" href="mailto:fencemeinsd@gmail.com">Email us</a>
+      </div>
+      <div class="rate">CA License #1085541 · Licensed, bonded &amp; insured</div>
+    </div>
+  </div>
+</header>
+
+<div class="strip"><ul><li><b>15+ yrs</b><small>Building fences</small></li><li><b>#1085541</b><small>CA contractor license</small></li><li><b>Bonded</b><small>Licensed and insured</small></li><li><b>Free</b><small>Estimates</small></li></ul></div>
+
+<main>
+<section id="services">
+  <div class="wrap">
+    <div class="label reveal">What we do</div>
+    <h2 class="reveal">Every kind of fence.</h2>
+    <p class="lede reveal">Privacy, security, a pool code requirement or just curb appeal. One crew handles the design and the install.</p>
+    <div class="services"><article class="svc reveal"><span class="n">01</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V7l2-3 2 3v14M11 21V7l2-3 2 3v14M17 21V7l2-3 2 3v14M3 11h20M3 17h20"/></svg><h3>Vinyl &amp; wood fences</h3><p>Privacy fences in vinyl, wood and composite, built straight and set solid.</p></article><article class="svc reveal"><span class="n">02</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V8M10 21V8M15 21V8M20 21V8M3 11h19M3 18h19M5 8l-1-3M10 8l-1-3M15 8l-1-3M20 8l-1-3"/></svg><h3>Custom iron</h3><p>Custom iron fences and gates that look sharp and hold up for years.</p></article><article class="svc reveal"><span class="n">03</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="15" rx="1"/><path d="M12 6v15M3 13.5h18"/><circle cx="14" cy="14" r=".8"/></svg><h3>Gates &amp; motorized gates</h3><p>Walk gates, drive gates and automatic openers, hung so they swing right.</p></article><article class="svc reveal"><span class="n">04</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17c2 0 2 1.5 4.5 1.5S10 17 12 17s2 1.5 4.5 1.5S19 17 21 17"/><path d="M7 14V5a2 2 0 0 1 4 0M13 14V5a2 2 0 0 1 4 0M7 9h6"/></svg><h3>Pool fences</h3><p>Pool fencing to keep kids and pets safe around the water.</p></article><article class="svc reveal"><span class="n">05</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="1"/><path d="M8 7V3h8v4"/><path d="M3 12h18"/></svg><h3>Commercial fencing</h3><p>Chain link and commercial fences for lots, yards and businesses.</p></article>
+      <a class="svc cta-card reveal" href="tel:+16197883992"><h3>Need a<br>fence quote?</h3><p>(619) 788-3992 →</p></a>
+    </div>
+  </div>
+</section>
+
+<div class="sheet">
+<section id="process">
+  <div class="wrap">
+    <div class="label reveal">How it works</div>
+    <h2 class="reveal">Three steps. No runaround.</h2>
+    <div class="steps"><div class="step reveal"><h3>You call</h3><p>Tell us what you want fenced and why. Privacy, pets, pool, security.</p></div><div class="step reveal"><h3>Free estimate</h3><p>We measure, talk materials, and give you a clear written price.</p></div><div class="step reveal"><h3>We build it</h3><p>Posts set, panels hung, gates adjusted, and the site cleaned up.</p></div></div>
+    <div class="proof" id="reviews">
+      <div class="reveal"><div class="big">15+<small>years building fences in San Diego County</small></div></div>
+      <blockquote class="reveal">“Your best customer reviews go right here, so the next homeowner reads them before they call anyone else.”
+        <footer>Placeholder. Your real customer reviews would appear in this spot.</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="area">
+  <div class="wrap area">
+    <div>
+      <div class="label reveal">Service area</div>
+      <h2 class="reveal">All of San Diego County.</h2>
+      <p class="lede reveal">From the coast to East County. If you&#x27;re in the county, we likely cover you.</p>
+    </div>
+    <ul class="towns reveal"><li>San Diego</li><li>Chula Vista</li><li>El Cajon</li><li>La Mesa</li><li>Santee</li><li>Poway</li><li>Escondido</li><li>Carlsbad</li><li>Encinitas</li><li>Oceanside</li></ul>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="final-card reveal">
+      <h2>Ready for a new fence?</h2>
+      <div><a class="phone" href="tel:+16197883992">(619) 788-3992</a><small>Call or email Fence Me In: fencemeinsd@gmail.com</small></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>Fence Me In · San Diego County · CA License #1085541</span>
+    <span>Sample design by <a href="https://kaytrosites.github.io/" style="text-decoration:underline">TROSTsites</a> · trostsites@gmail.com</span>
+  </div>
+</footer>
+<div class="grain" aria-hidden="true"></div>
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
+<script>
+(function(){
+  if(!window.gsap||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  gsap.registerPlugin(ScrollTrigger);
+  var lenis=new Lenis({lerp:.1});
+  lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(function(t){lenis.raf(t*1000)});
+  gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();lenis.scrollTo(id,{offset:-20})}})});
+
+  var ease='expo.out';
+  var tl=gsap.timeline({defaults:{ease:ease,duration:1}});
+  tl.from('nav',{y:-24,opacity:0,duration:.8})
+    .from('.eyebrow',{y:20,opacity:0},.15)
+    .from('h1 .line>span',{yPercent:110,stagger:.12,duration:1.1},.2)
+    .from('.side>*',{y:24,opacity:0,stagger:.1},.55)
+    .from('.ghost',{opacity:0,x:60,duration:1.6},.3);
+  var lit=document.querySelector('.roofs .lit');
+  if(lit){var L=lit.getTotalLength();gsap.fromTo(lit,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,duration:2.2,ease:'power2.inOut',delay:.6})}
+
+  document.querySelectorAll('.count').forEach(function(el){
+    var to=parseFloat(el.dataset.to),dec=+(el.dataset.dec||0),o={v:0};
+    gsap.to(o,{v:to,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 92%',once:true},
+      onUpdate:function(){el.textContent=o.v.toFixed(dec)}});
+  });
+  gsap.set('.reveal',{y:36,opacity:0});
+  ScrollTrigger.batch('.reveal',{start:'top 88%',once:true,
+    onEnter:function(b){gsap.to(b,{y:0,opacity:1,duration:.9,ease:ease,stagger:.08,overwrite:true})}});
+  gsap.to('.ghost',{yPercent:-18,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+})();
+</script>
+</body>
+</html>
