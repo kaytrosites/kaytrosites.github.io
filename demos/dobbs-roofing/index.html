@@ -8,6 +8,7 @@
 <meta name="description" content="A sample website design for Dobbs Roofing Company in Chula Vista, made by TROSTsites. Not affiliated with Dobbs Roofing Company.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="../../assets/vendor/lenis.css">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 html,body{background:#0e0d0c}
@@ -33,8 +34,7 @@ svg{display:block}
 .ghost{position:absolute;right:-2vw;bottom:-6vw;font-family:Anton,sans-serif;font-size:36vw;line-height:.8;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(243,239,231,.07);z-index:-1;user-select:none;white-space:nowrap}
 .roofs{position:absolute;left:0;right:0;bottom:0;height:40%;z-index:-1;opacity:.55}
 .roofs path{fill:none;stroke:rgba(243,239,231,.09);stroke-width:1.2;vector-effect:non-scaling-stroke}
-.roofs .lit{stroke:var(--accent);stroke-width:2;stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 2.4s .5s var(--ease) forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
+.roofs .lit{stroke:var(--accent);stroke-width:2}
 nav{display:flex;align-items:center;justify-content:space-between;padding:26px 48px}
 .mark{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:-.01em;font-size:16px}
 .mark svg{width:34px;height:34px}
@@ -51,7 +51,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:26px 4
 .eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-bottom:22px}
 .eyebrow:before{content:"";width:32px;height:1px;background:var(--accent)}
 h1{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(54px,7.2vw,118px);line-height:.9;letter-spacing:-.015em}
-h1 span{display:block;white-space:nowrap}
+h1 .line>span{white-space:nowrap}
 h1 .soft{color:var(--mute)}
 .side{display:flex;flex-direction:column;gap:22px;padding-bottom:10px}
 .side p{color:var(--mute);font-size:16px}
@@ -118,16 +118,12 @@ footer.site{border-top:1px solid var(--faint);padding:32px 0 44px;font-size:13px
 footer.site .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 
 /* Entrance */
-.in{opacity:0;transform:translateY(24px);animation:rise .9s var(--ease) forwards}
-.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
-@keyframes rise{to{opacity:1;transform:none}}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.reveal.on{opacity:1;transform:none}
+h1 .line{display:block;overflow:hidden;padding-bottom:.06em;margin-bottom:-.06em}
+h1 .line>span{display:block}
 .grain{position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 
 @media (prefers-reduced-motion:reduce){
-  .in,.reveal{opacity:1;transform:none;animation:none;transition:none}
   .roofs .lit{animation:none;stroke-dashoffset:0}
 }
 @media (max-width:980px){
@@ -143,7 +139,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
   .navlinks{display:none}
   nav .pill{padding:10px 16px}
   .hero-body{padding-bottom:40px}
-  h1 span{white-space:normal}
+  h1 .line>span{white-space:normal}
   .strip li{padding:20px}
   .strip b{font-size:26px}
   section{padding:96px 0}
@@ -166,7 +162,7 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
     <path class="lit" d="M1060 400 L1060 230 L1180 300 L1300 280 L1440 330"/>
   </svg>
 
-  <nav class="in">
+  <nav>
     <a class="mark" href="#" aria-label="Dobbs Roofing Company">
       <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#e2632a"/><path d="M7 19 17 10l10 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 18v7h12v-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>
       Dobbs Roofing Co.
@@ -177,10 +173,10 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 
   <div class="hero-body">
     <div>
-      <div class="eyebrow in d1">Chula Vista roofers · 35+ years</div>
-      <h1 class="in d2"><span>From a hole</span><span class="soft">in your roof,</span><span>to a whole new roof.</span></h1>
+      <div class="eyebrow">Chula Vista roofers · 35+ years</div>
+      <h1><span class="line"><span>From a hole</span></span><span class="line"><span class="soft">in your roof,</span></span><span class="line"><span>to a whole new roof.</span></span></h1>
     </div>
-    <div class="side in d3">
+    <div class="side">
       <p>Leak repairs, re-roofs and full roof replacements for homes and businesses across San Diego's South Bay. Licensed, bonded and fully insured.</p>
       <div class="ctas">
         <a class="pill pill-solid" href="tel:+16195642701"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(619) 564-2701</a>
@@ -195,8 +191,8 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 
 <div class="strip">
   <ul>
-    <li><b>35+ yrs</b><small>Roofing experience</small></li>
-    <li><b>4.9 ★</b><small>Average customer rating</small></li>
+    <li><b><span class="count" data-to="35">35</span>+ yrs</b><small>Roofing experience</small></li>
+    <li><b><span class="count" data-to="4.9" data-dec="1">4.9</span> ★</b><small>Average customer rating</small></li>
     <li><b>Res + Comm</b><small>Homes and businesses</small></li>
     <li><b>Licensed</b><small>Bonded and fully insured</small></li>
   </ul>
@@ -285,13 +281,38 @@ a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius
 </footer>
 <div class="grain" aria-hidden="true"></div>
 
+<script src="../../assets/vendor/gsap.min.js"></script>
+<script src="../../assets/vendor/ScrollTrigger.min.js"></script>
+<script src="../../assets/vendor/lenis.min.js"></script>
 <script>
 (function(){
-  var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){els.forEach(function(e){e.classList.add('on')});return}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
-  els.forEach(function(e,i){e.style.transitionDelay=(i%3)*0.08+'s';io.observe(e)});
-  setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('on')})},1800);
+  if(!window.gsap||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  gsap.registerPlugin(ScrollTrigger);
+  var lenis=new Lenis({lerp:.1});
+  lenis.on('scroll',ScrollTrigger.update);
+  gsap.ticker.add(function(t){lenis.raf(t*1000)});
+  gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=a.getAttribute('href');if(id.length>1&&document.querySelector(id)){e.preventDefault();lenis.scrollTo(id,{offset:-20})}})});
+
+  var ease='expo.out';
+  var tl=gsap.timeline({defaults:{ease:ease,duration:1}});
+  tl.from('nav',{y:-24,opacity:0,duration:.8})
+    .from('.eyebrow',{y:20,opacity:0},.15)
+    .from('h1 .line>span',{yPercent:110,stagger:.12,duration:1.1},.2)
+    .from('.side>*',{y:24,opacity:0,stagger:.1},.55)
+    .from('.ghost',{opacity:0,x:60,duration:1.6},.3);
+  var lit=document.querySelector('.roofs .lit');
+  if(lit){var L=lit.getTotalLength();gsap.fromTo(lit,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,duration:2.2,ease:'power2.inOut',delay:.6})}
+
+  document.querySelectorAll('.count').forEach(function(el){
+    var to=parseFloat(el.dataset.to),dec=+(el.dataset.dec||0),o={v:0};
+    gsap.to(o,{v:to,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 92%',once:true},
+      onUpdate:function(){el.textContent=o.v.toFixed(dec)}});
+  });
+  gsap.set('.reveal',{y:36,opacity:0});
+  ScrollTrigger.batch('.reveal',{start:'top 88%',once:true,
+    onEnter:function(b){gsap.to(b,{y:0,opacity:1,duration:.9,ease:ease,stagger:.08,overwrite:true})}});
+  gsap.to('.ghost',{yPercent:-18,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
 })();
 </script>
 </body>
