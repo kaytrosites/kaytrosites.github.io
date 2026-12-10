@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Dobbs Roofing Company · Sample design by TROSTsites</title>
+<meta name="description" content="A sample website design for Dobbs Roofing Company in Chula Vista, made by TROSTsites. Not affiliated with Dobbs Roofing Company.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html,body{background:#0e0d0c}
+:root{
+  --bg:#0e0d0c;--ink:#f3efe7;--mute:rgba(243,239,231,.62);--faint:rgba(243,239,231,.14);
+  --paper:#f3efe7;--paper-ink:#151310;--accent:#e2632a;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.55}
+::selection{background:rgba(226,99,42,.35)}
+a{color:inherit;text-decoration:none}
+svg{display:block}
+.wrap{max-width:1240px;margin:0 auto;padding:0 48px}
+
+/* Demo notice */
+.demo{position:relative;z-index:20;background:var(--paper);color:var(--paper-ink);font-size:13px;text-align:center;padding:9px 16px;font-weight:500}
+.demo a{text-decoration:underline;text-underline-offset:2px}
+
+/* Hero */
+.hero{position:relative;min-height:calc(100svh - 38px);display:flex;flex-direction:column;overflow:hidden;isolation:isolate}
+.ghost{position:absolute;right:-2vw;bottom:-6vw;font-family:Anton,sans-serif;font-size:36vw;line-height:.8;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(243,239,231,.07);z-index:-1;user-select:none;white-space:nowrap}
+.roofs{position:absolute;left:0;right:0;bottom:0;height:40%;z-index:-1;opacity:.55}
+.roofs path{fill:none;stroke:rgba(243,239,231,.09);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.roofs .lit{stroke:var(--accent);stroke-width:2;stroke-dasharray:2400;stroke-dashoffset:2400;animation:draw 2.4s .5s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+nav{display:flex;align-items:center;justify-content:space-between;padding:26px 48px}
+.mark{display:flex;align-items:center;gap:12px;font-weight:600;letter-spacing:-.01em;font-size:16px}
+.mark svg{width:34px;height:34px}
+.navlinks{display:flex;gap:34px;font-size:14px;color:var(--mute)}
+.navlinks a:hover{color:var(--ink)}
+.pill{display:inline-flex;align-items:center;gap:10px;border-radius:99px;font-weight:600;font-size:14px;padding:12px 22px;transition:transform .2s var(--ease),background .2s}
+.pill:active{transform:scale(.97)}
+.pill-solid{background:var(--accent);color:#fff}
+.pill-solid:hover{background:#ee7438}
+.pill-ghost{border:1px solid var(--faint);color:var(--ink)}
+.pill-ghost:hover{background:rgba(243,239,231,.06)}
+.pill svg{width:16px;height:16px}
+.hero-body{margin-top:auto;padding:0 48px 64px;display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:56px;align-items:end}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-bottom:22px}
+.eyebrow:before{content:"";width:32px;height:1px;background:var(--accent)}
+h1{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(54px,7.2vw,118px);line-height:.9;letter-spacing:-.015em}
+h1 span{display:block;white-space:nowrap}
+h1 .soft{color:var(--mute)}
+.side{display:flex;flex-direction:column;gap:22px;padding-bottom:10px}
+.side p{color:var(--mute);font-size:16px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.rate{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute)}
+.stars{display:flex;gap:2px;color:var(--accent)}
+.stars svg{width:15px;height:15px}
+
+/* Fact strip */
+.strip{border-top:1px solid var(--faint);border-bottom:1px solid var(--faint)}
+.strip ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr)}
+.strip li{padding:26px 48px;border-right:1px solid var(--faint)}
+.strip li:last-child{border-right:0}
+.strip b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:34px;letter-spacing:-.01em;line-height:1.1}
+.strip small{font-size:13px;color:var(--mute)}
+
+/* Sections */
+section{padding:136px 0}
+.label{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;font-weight:600}
+h2{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(40px,5.6vw,80px);line-height:.95;letter-spacing:-.01em;max-width:14ch}
+.lede{color:var(--mute);max-width:30rem;margin-top:22px;font-size:17px}
+
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--faint);border:1px solid var(--faint);margin-top:72px}
+.svc{background:var(--bg);padding:38px 34px 42px;min-height:250px;display:flex;flex-direction:column;transition:background .25s}
+.svc:hover{background:#171513}
+.svc .n{font-size:12px;letter-spacing:.2em;color:var(--mute)}
+.svc svg{width:36px;height:36px;margin:30px 0 22px;stroke:var(--accent);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.svc h3{font-size:20px;font-weight:600;letter-spacing:-.01em;margin-bottom:8px}
+.svc p{color:var(--mute);font-size:15px;max-width:32ch}
+.svc.cta-card{background:var(--accent);color:#fff;justify-content:space-between}
+.svc.cta-card:hover{background:#ea6d33}
+.svc.cta-card h3{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:34px;line-height:1;letter-spacing:0}
+.svc.cta-card p{color:rgba(255,255,255,.85)}
+
+/* Paper sheet */
+.sheet{background:var(--paper);color:var(--paper-ink);border-radius:48px 48px 0 0;position:relative;z-index:2}
+.sheet .label{color:#b8481a}
+.sheet .lede{color:rgba(21,19,16,.65)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:72px;counter-reset:s}
+.step{border-top:2px solid var(--paper-ink);padding-top:24px}
+.step:before{counter-increment:s;content:"0" counter(s);font-family:Anton,sans-serif;font-size:56px;line-height:1;display:block;margin-bottom:18px;color:#b8481a}
+.step h3{font-size:20px;font-weight:600;margin-bottom:8px;letter-spacing:-.01em}
+.step p{color:rgba(21,19,16,.68);font-size:15px;max-width:34ch}
+
+.proof{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:center;margin-top:128px;padding-top:96px;border-top:1px solid rgba(21,19,16,.14)}
+.big{font-family:Anton,sans-serif;font-size:clamp(110px,16vw,220px);line-height:.8;letter-spacing:-.02em}
+.big sup{font-size:.28em;vertical-align:top;position:relative;top:.25em;margin-left:6px}
+.proof .stars{margin:22px 0 10px}
+.proof .stars svg{width:24px;height:24px;color:#d4541c}
+blockquote{font-size:clamp(22px,2.4vw,30px);line-height:1.3;letter-spacing:-.015em;font-weight:500}
+blockquote footer{margin-top:18px;font-size:14px;color:rgba(21,19,16,.6);font-weight:400;letter-spacing:0}
+
+/* Area + final CTA */
+.area{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+.towns{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.towns li{border:1px solid var(--faint);border-radius:99px;padding:9px 18px;font-size:14px;color:var(--mute)}
+.final{padding:0 0 120px}
+.final-card{border-radius:40px;background:var(--accent);color:#fff;padding:88px 72px;display:flex;justify-content:space-between;align-items:flex-end;gap:48px;flex-wrap:wrap;position:relative;overflow:hidden}
+.final-card h2{color:#fff;max-width:12ch}
+.phone{font-family:Anton,sans-serif;font-size:clamp(40px,5vw,72px);line-height:1;letter-spacing:-.01em;display:block}
+.phone:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:8px}
+.final-card small{display:block;margin-top:12px;font-size:14px;color:rgba(255,255,255,.82)}
+footer.site{border-top:1px solid var(--faint);padding:32px 0 44px;font-size:13px;color:var(--mute)}
+footer.site .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+
+/* Entrance */
+.in{opacity:0;transform:translateY(24px);animation:rise .9s var(--ease) forwards}
+.d1{animation-delay:.1s}.d2{animation-delay:.25s}.d3{animation-delay:.4s}.d4{animation-delay:.55s}
+@keyframes rise{to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.reveal.on{opacity:1;transform:none}
+.grain{position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+@media (prefers-reduced-motion:reduce){
+  .in,.reveal{opacity:1;transform:none;animation:none;transition:none}
+  .roofs .lit{animation:none;stroke-dashoffset:0}
+}
+@media (max-width:980px){
+  .hero-body{grid-template-columns:1fr;gap:28px}
+  .services{grid-template-columns:1fr 1fr}
+  .proof,.area{grid-template-columns:1fr;gap:48px}
+  .strip ul{grid-template-columns:1fr 1fr}
+  .strip li:nth-child(2){border-right:0}
+  .strip li:nth-child(-n+2){border-bottom:1px solid var(--faint)}
+}
+@media (max-width:680px){
+  .wrap,nav,.hero-body{padding-left:20px;padding-right:20px}
+  .navlinks{display:none}
+  nav .pill{padding:10px 16px}
+  .hero-body{padding-bottom:40px}
+  h1 span{white-space:normal}
+  .strip li{padding:20px}
+  .strip b{font-size:26px}
+  section{padding:96px 0}
+  .services,.steps{grid-template-columns:1fr}
+  .steps{gap:36px}
+  .sheet{border-radius:32px 32px 0 0}
+  .final-card{padding:56px 28px;border-radius:28px}
+  .ctas .pill{flex:1 1 100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="demo">Sample design by <a href="https://kaytrosites.github.io/">TROSTsites</a> for Dobbs Roofing Company. Not affiliated with or published by Dobbs Roofing.</div>
+
+<header class="hero">
+  <div class="ghost" aria-hidden="true">ROOF</div>
+  <svg class="roofs" viewBox="0 0 1440 400" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 330 L120 270 L240 330 L300 300 L420 210 L540 300 L600 280 L700 230 L800 280 L860 250 L1000 150 L1140 250 L1200 230 L1290 190 L1380 230 L1440 210"/>
+    <path d="M0 370 L90 330 L180 370 L260 350 L380 290 L500 350 L620 320 L720 270 L820 320 L940 300 L1060 230 L1180 300 L1300 280 L1440 330"/>
+    <path class="lit" d="M1060 400 L1060 230 L1180 300 L1300 280 L1440 330"/>
+  </svg>
+
+  <nav class="in">
+    <a class="mark" href="#" aria-label="Dobbs Roofing Company">
+      <svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#e2632a"/><path d="M7 19 17 10l10 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 18v7h12v-7" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>
+      Dobbs Roofing Co.
+    </a>
+    <div class="navlinks"><a href="#services">Services</a><a href="#process">How it works</a><a href="#reviews">Reviews</a><a href="#area">Service area</a></div>
+    <a class="pill pill-solid" href="tel:+16195642701">Call for a quote</a>
+  </nav>
+
+  <div class="hero-body">
+    <div>
+      <div class="eyebrow in d1">Chula Vista roofers · 35+ years</div>
+      <h1 class="in d2"><span>From a hole</span><span class="soft">in your roof,</span><span>to a whole new roof.</span></h1>
+    </div>
+    <div class="side in d3">
+      <p>Leak repairs, re-roofs and full roof replacements for homes and businesses across San Diego's South Bay. Licensed, bonded and fully insured.</p>
+      <div class="ctas">
+        <a class="pill pill-solid" href="tel:+16195642701"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(619) 564-2701</a>
+        <a class="pill pill-ghost" href="#services">See services</a>
+      </div>
+      <div class="rate"><span class="stars" aria-label="4.9 out of 5 stars">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>
+      </span>4.9 from 28 customer reviews</div>
+    </div>
+  </div>
+</header>
+
+<div class="strip">
+  <ul>
+    <li><b>35+ yrs</b><small>Roofing experience</small></li>
+    <li><b>4.9 ★</b><small>Average customer rating</small></li>
+    <li><b>Res + Comm</b><small>Homes and businesses</small></li>
+    <li><b>Licensed</b><small>Bonded and fully insured</small></li>
+  </ul>
+</div>
+
+<main>
+<section id="services">
+  <div class="wrap">
+    <div class="label reveal">What we do</div>
+    <h2 class="reveal">Every roof job, start to finish.</h2>
+    <p class="lede reveal">Whether it's one leak over the closet or a full tear-off, you deal with the same crew from the estimate to the cleanup.</p>
+    <div class="services">
+      <article class="svc reveal"><span class="n">01</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s6 6.4 6 10.5A6 6 0 0 1 6 13.5C6 9.4 12 3 12 3z"/></svg>
+        <h3>Leak repair</h3><p>Find the source, fix it right, and keep the water out before the next storm.</p></article>
+      <article class="svc reveal"><span class="n">02</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12 12 4l9 8"/><path d="M5 10v10h14V10"/></svg>
+        <h3>New roofs &amp; re-roofs</h3><p>Complete tear-off and replacement when patching no longer makes sense.</p></article>
+      <article class="svc reveal"><span class="n">03</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18"/><path d="M4 9v3a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V9"/><path d="M17 15v6"/></svg>
+        <h3>Gutters &amp; fascia</h3><p>Rain gutters and fascia board replacement to finish the job properly.</p></article>
+      <article class="svc reveal"><span class="n">04</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="1"/><path d="M8 7V3h8v4"/><path d="M3 12h18"/></svg>
+        <h3>Commercial roofing</h3><p>Roofs for storefronts, offices and multi-unit buildings around the South Bay.</p></article>
+      <article class="svc reveal"><span class="n">05</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <h3>Inspections &amp; estimates</h3><p>A straight answer on what your roof needs now, and what can wait.</p></article>
+      <a class="svc cta-card reveal" href="tel:+16195642701"><h3>Got a leak?<br>Call now.</h3><p>(619) 564-2701 →</p></a>
+    </div>
+  </div>
+</section>
+
+<div class="sheet">
+<section id="process">
+  <div class="wrap">
+    <div class="label reveal">How it works</div>
+    <h2 class="reveal">Three steps. No runaround.</h2>
+    <div class="steps">
+      <div class="step reveal"><h3>You call</h3><p>Tell us what's going on. Leak, worn shingles, or a roof that's done. You'll talk to the roofer, not a call center.</p></div>
+      <div class="step reveal"><h3>We come look</h3><p>We get up on the roof, find the real problem, and give you a clear estimate in plain English.</p></div>
+      <div class="step reveal"><h3>We fix it</h3><p>The crew does the work, cleans up the site, and makes sure it holds when the rain comes.</p></div>
+    </div>
+
+    <div class="proof" id="reviews">
+      <div class="reveal">
+        <div class="big">4.9<sup>★</sup></div>
+        <div class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></div>
+        <p style="color:rgba(21,19,16,.6);font-size:15px">Average from 28 customer reviews</p>
+      </div>
+      <blockquote class="reveal">“Your reviews belong here, front and center, so the next homeowner sees them before they call anyone else.”
+        <footer>Placeholder. Your real customer reviews would appear in this spot.</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="area">
+  <div class="wrap area">
+    <div>
+      <div class="label reveal">Service area</div>
+      <h2 class="reveal">Based on 2nd Ave in Chula Vista.</h2>
+      <p class="lede reveal">Local crew, local roofs. If you're in the South Bay, we're close by.</p>
+    </div>
+    <ul class="towns reveal">
+      <li>Chula Vista</li><li>National City</li><li>Bonita</li><li>Imperial Beach</li><li>Eastlake</li><li>Otay Ranch</li><li>San Diego</li><li>Spring Valley</li>
+    </ul>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="final-card reveal">
+      <h2>Rain in the forecast?</h2>
+      <div><a class="phone" href="tel:+16195642701">(619) 564-2701</a><small>Call Dobbs Roofing Company for an estimate.</small></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>Dobbs Roofing Company · 2nd Ave, Chula Vista, CA 91910 · Licensed, bonded &amp; insured</span>
+    <span>Sample design by <a href="https://kaytrosites.github.io/" style="text-decoration:underline">TROSTsites</a> · trostsites@gmail.com</span>
+  </div>
+</footer>
+<div class="grain" aria-hidden="true"></div>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches){els.forEach(function(e){e.classList.add('on')});return}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.15});
+  els.forEach(function(e,i){e.style.transitionDelay=(i%3)*0.08+'s';io.observe(e)});
+  setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<innerHeight)e.classList.add('on')})},1800);
+})();
+</script>
+</body>
+</html>
