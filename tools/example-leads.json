@@ -1,0 +1,489 @@
+[
+ {
+  "slug": "mg-drywall",
+  "kind": "drywall",
+  "name": "MG Drywall",
+  "short": "MG Drywall",
+  "accent": "#3d86c6",
+  "accent_ink": "#ffffff",
+  "ghost": "DRYWALL",
+  "phone": "(619) 906-6379",
+  "email": "mgdrywall619@gmail.com",
+  "eyebrow": "San Diego drywall repair",
+  "headline": [
+   "Holes, cracks,",
+   "water damage.",
+   "Gone for good."
+  ],
+  "lede": "Drywall repair and finishing for San Diego homes. Patches that match the wall around them, so nobody can tell where the damage was.",
+  "trust": "Ask for Luis \u00b7 San Diego, CA",
+  "facts": [
+   [
+    "Drywall",
+    "Repair and finishing"
+   ],
+   [
+    "Local",
+    "San Diego based"
+   ],
+   [
+    "Ask for Luis",
+    "Talk to the person doing the work"
+   ],
+   [
+    "Free quote",
+    "Call or email to start"
+   ]
+  ],
+  "svc_title": "Walls that look brand new.",
+  "svc_lede": "From a doorknob hole to a ceiling after a leak, the patch should disappear into the wall. That's the whole job.",
+  "services": [
+   [
+    "patch",
+    "Holes & cracks",
+    "Doorknob holes, settling cracks and dings patched and blended in."
+   ],
+   [
+    "drop",
+    "Water damage",
+    "Cut out the bad section, replace it, and finish it to match."
+   ],
+   [
+    "texture",
+    "Texture matching",
+    "Orange peel, knockdown or smooth, matched to the rest of the room."
+   ],
+   [
+    "wall",
+    "Wall finishing",
+    "Taping, mudding and sanding to a clean, paint-ready surface."
+   ],
+   [
+    "tools",
+    "Small jobs welcome",
+    "One patch or a whole room. No job too small to call about."
+   ]
+  ],
+  "cta_card": "Hole in<br>the wall?",
+  "steps": [
+   [
+    "Send a photo",
+    "Text or email a picture of the damage and you'll get a straight answer on what it takes."
+   ],
+   [
+    "Get a price",
+    "A clear quote before any work starts, with no surprises later."
+   ],
+   [
+    "Walls fixed",
+    "Patched, textured and ready for paint, with the mess cleaned up."
+   ]
+  ],
+  "big": "1 call",
+  "big_label": "is all it takes to get your walls fixed",
+  "area_title": "Local to San Diego.",
+  "area_lede": "Serving homes around San Diego. Call to check if you're in range.",
+  "towns": [
+   "San Diego",
+   "Serra Mesa",
+   "Clairemont",
+   "Kearny Mesa",
+   "Mission Valley",
+   "Linda Vista",
+   "Tierrasanta",
+   "La Mesa"
+  ],
+  "final": "Got a hole in the wall?",
+  "footer": "MG Drywall \u00b7 San Diego, CA"
+ },
+ {
+  "slug": "fence-me-in",
+  "kind": "fence",
+  "name": "Fence Me In",
+  "short": "Fence Me In",
+  "accent": "#3f9a57",
+  "accent_ink": "#ffffff",
+  "ghost": "FENCE",
+  "phone": "(619) 788-3992",
+  "email": "fencemeinsd@gmail.com",
+  "eyebrow": "San Diego County fence builder \u00b7 15+ years",
+  "headline": [
+   "Vinyl. Wood. Iron.",
+   "Built right,",
+   "built to last."
+  ],
+  "lede": "Residential and commercial fences, gates and pool fencing across San Diego County. Licensed, bonded and insured, with free estimates.",
+  "trust": "CA License #1085541 \u00b7 Licensed, bonded & insured",
+  "facts": [
+   [
+    "15+ yrs",
+    "Building fences"
+   ],
+   [
+    "#1085541",
+    "CA contractor license"
+   ],
+   [
+    "Bonded",
+    "Licensed and insured"
+   ],
+   [
+    "Free",
+    "Estimates"
+   ]
+  ],
+  "svc_title": "Every kind of fence.",
+  "svc_lede": "Privacy, security, a pool code requirement or just curb appeal. One crew handles the design and the install.",
+  "services": [
+   [
+    "fence",
+    "Vinyl & wood fences",
+    "Privacy fences in vinyl, wood and composite, built straight and set solid."
+   ],
+   [
+    "iron",
+    "Custom iron",
+    "Custom iron fences and gates that look sharp and hold up for years."
+   ],
+   [
+    "gate",
+    "Gates & motorized gates",
+    "Walk gates, drive gates and automatic openers, hung so they swing right."
+   ],
+   [
+    "pool",
+    "Pool fences",
+    "Pool fencing to keep kids and pets safe around the water."
+   ],
+   [
+    "building",
+    "Commercial fencing",
+    "Chain link and commercial fences for lots, yards and businesses."
+   ]
+  ],
+  "cta_card": "Need a<br>fence quote?",
+  "steps": [
+   [
+    "You call",
+    "Tell us what you want fenced and why. Privacy, pets, pool, security."
+   ],
+   [
+    "Free estimate",
+    "We measure, talk materials, and give you a clear written price."
+   ],
+   [
+    "We build it",
+    "Posts set, panels hung, gates adjusted, and the site cleaned up."
+   ]
+  ],
+  "big": "15+",
+  "big_label": "years building fences in San Diego County",
+  "area_title": "All of San Diego County.",
+  "area_lede": "From the coast to East County. If you're in the county, we likely cover you.",
+  "towns": [
+   "San Diego",
+   "Chula Vista",
+   "El Cajon",
+   "La Mesa",
+   "Santee",
+   "Poway",
+   "Escondido",
+   "Carlsbad",
+   "Encinitas",
+   "Oceanside"
+  ],
+  "final": "Ready for a new fence?",
+  "footer": "Fence Me In \u00b7 San Diego County \u00b7 CA License #1085541"
+ },
+ {
+  "slug": "amg-drywall",
+  "kind": "drywall",
+  "name": "AMG Drywall, Inc.",
+  "short": "AMG Drywall",
+  "accent": "#e3a72f",
+  "accent_ink": "#151310",
+  "ghost": "AMG",
+  "phone": "(858) 837-7673",
+  "email": "amgdrywallinc@gmail.com",
+  "eyebrow": "San Diego County drywall contractor",
+  "headline": [
+   "Smooth walls",
+   "start with",
+   "the right crew."
+  ],
+  "lede": "Drywall installation, repair and patching for San Diego County homes, from new walls and remodels to water damage and texture matching.",
+  "trust": "CSLB License #1117720 \u00b7 San Diego County",
+  "facts": [
+   [
+    "#1117720",
+    "CSLB license"
+   ],
+   [
+    "Install",
+    "New walls and remodels"
+   ],
+   [
+    "Repair",
+    "Holes, cracks, water"
+   ],
+   [
+    "Texture",
+    "Matched to your walls"
+   ]
+  ],
+  "svc_title": "Install, repair, finish.",
+  "svc_lede": "Whether it's a new wall going up or damage that needs to vanish, the finish is what people notice.",
+  "services": [
+   [
+    "wall",
+    "Drywall installation",
+    "New walls, additions and remodels, hung and finished properly."
+   ],
+   [
+    "patch",
+    "Repair & patching",
+    "Holes and cracks patched so they blend into the wall around them."
+   ],
+   [
+    "drop",
+    "Water damage",
+    "Damaged drywall cut out, replaced and finished after a leak."
+   ],
+   [
+    "texture",
+    "Texture matching",
+    "New sections textured to match the rest of the room."
+   ],
+   [
+    "search",
+    "Free estimates",
+    "A clear answer on what the job needs, and what it costs."
+   ]
+  ],
+  "cta_card": "Drywall<br>job?",
+  "steps": [
+   [
+    "You reach out",
+    "Call, email or send photos of the project or the damage."
+   ],
+   [
+    "We quote it",
+    "A straight estimate in plain English before work starts."
+   ],
+   [
+    "Clean finish",
+    "Hung, taped, textured and left paint-ready, with cleanup included."
+   ]
+  ],
+  "big": "#1117720",
+  "big_label": "Licensed with the California CSLB",
+  "area_title": "Serving San Diego County.",
+  "area_lede": "Homes and remodels across the county.",
+  "towns": [
+   "San Diego",
+   "Chula Vista",
+   "La Mesa",
+   "El Cajon",
+   "Poway",
+   "Escondido",
+   "Carlsbad",
+   "Oceanside"
+  ],
+  "final": "Walls need work?",
+  "footer": "AMG Drywall, Inc. \u00b7 San Diego County \u00b7 CSLB #1117720"
+ },
+ {
+  "slug": "soriano-drywall",
+  "kind": "drywall",
+  "name": "Soriano Drywall Inc.",
+  "short": "Soriano Drywall",
+  "accent": "#d5472f",
+  "accent_ink": "#ffffff",
+  "ghost": "SORIANO",
+  "phone": "(760) 272-3660",
+  "email": "sorianodrywallinc8@gmail.com",
+  "eyebrow": "Residential & commercial drywall \u00b7 C-9 licensed",
+  "headline": [
+   "Hang it. Tape it.",
+   "Texture it.",
+   "Done right."
+  ],
+  "lede": "Drywall hanging, taping, repair, popcorn removal and steel framing for homes and commercial projects across San Diego County.",
+  "trust": "C-9 Drywall License #1090383 \u00b7 Licensed & insured",
+  "facts": [
+   [
+    "C-9",
+    "Drywall license #1090383"
+   ],
+   [
+    "Res + Comm",
+    "Homes and businesses"
+   ],
+   [
+    "7 days",
+    "Open every day"
+   ],
+   [
+    "Licensed",
+    "And insured"
+   ]
+  ],
+  "svc_title": "From framing to finish.",
+  "svc_lede": "New construction or a patch after a leak, the same crew handles every stage of the wall.",
+  "services": [
+   [
+    "frame",
+    "Steel framing",
+    "Metal stud framing for new walls, ceilings and commercial build-outs."
+   ],
+   [
+    "wall",
+    "Hanging & taping",
+    "New construction and remodels, hung and taped to a clean finish."
+   ],
+   [
+    "patch",
+    "Repair & water damage",
+    "Holes, cracks and leak damage repaired and blended in."
+   ],
+   [
+    "texture",
+    "Popcorn removal",
+    "Old popcorn ceilings scraped and refinished smooth or textured."
+   ],
+   [
+    "building",
+    "Commercial drywall",
+    "Offices, retail and multi-unit projects, start to finish."
+   ]
+  ],
+  "cta_card": "Start your<br>project.",
+  "steps": [
+   [
+    "You call",
+    "Tell us about the job, big or small, residential or commercial."
+   ],
+   [
+    "We quote it",
+    "We look at the scope and give you a clear, honest number."
+   ],
+   [
+    "We finish it",
+    "Framed, hung, taped and textured, with the site left clean."
+   ]
+  ],
+  "big": "C-9",
+  "big_label": "Licensed drywall contractor \u00b7 #1090383",
+  "area_title": "San Diego County, every day.",
+  "area_lede": "Open seven days a week, 7 AM to 6 PM.",
+  "towns": [
+   "San Marcos",
+   "Escondido",
+   "Vista",
+   "Carlsbad",
+   "Oceanside",
+   "Encinitas",
+   "Poway",
+   "San Diego"
+  ],
+  "final": "Got a drywall job?",
+  "footer": "Soriano Drywall Inc. \u00b7 San Diego County \u00b7 C-9 License #1090383"
+ },
+ {
+  "slug": "tornado-fence",
+  "kind": "fence",
+  "name": "Tornado Fence Company",
+  "short": "Tornado Fence",
+  "accent": "#1e9c8d",
+  "accent_ink": "#ffffff",
+  "ghost": "TORNADO",
+  "phone": "(760) 755-9810",
+  "email": "tfcompany34@gmail.com",
+  "eyebrow": "North County fence installation",
+  "headline": [
+   "Wood, vinyl",
+   "& privacy fences",
+   "for North County."
+  ],
+  "lede": "Wood, vinyl and privacy fence installation for homes across North County San Diego. Licensed, bonded, and free estimates.",
+  "trust": "CA License #974886 \u00b7 Bonded",
+  "facts": [
+   [
+    "#974886",
+    "CA contractor license"
+   ],
+   [
+    "Bonded",
+    "Bond on file"
+   ],
+   [
+    "Wood + Vinyl",
+    "Privacy fencing"
+   ],
+   [
+    "Free",
+    "Estimates"
+   ]
+  ],
+  "svc_title": "Fences that hold up.",
+  "svc_lede": "Privacy from the neighbors, a safe yard for the dog, or a fence that finally stops leaning.",
+  "services": [
+   [
+    "fence",
+    "Wood fences",
+    "Classic wood fence installation, built straight with posts set solid."
+   ],
+   [
+    "fence",
+    "Vinyl fences",
+    "Low-maintenance vinyl that won't rot, warp or need paint."
+   ],
+   [
+    "wall",
+    "Privacy fences",
+    "Tall privacy fencing so your backyard is actually yours."
+   ],
+   [
+    "tools",
+    "Affordable installs",
+    "Fair pricing, with a 5% discount for returning customers."
+   ],
+   [
+    "search",
+    "Free estimates",
+    "We come out, measure, and give you a clear price."
+   ]
+  ],
+  "cta_card": "Get a free<br>estimate.",
+  "steps": [
+   [
+    "You call",
+    "Tell us the length, the style and what the fence is for."
+   ],
+   [
+    "Free estimate",
+    "We measure the line and give you a written price."
+   ],
+   [
+    "We install",
+    "Posts set, panels up, gates hung and the yard cleaned up."
+   ]
+  ],
+  "big": "5% off",
+  "big_label": "for returning customers",
+  "area_title": "North County San Diego.",
+  "area_lede": "Local to Escondido and Vista. Call to confirm your area.",
+  "towns": [
+   "Escondido",
+   "Vista",
+   "San Marcos",
+   "Oceanside",
+   "Carlsbad",
+   "Fallbrook",
+   "Valley Center",
+   "Poway"
+  ],
+  "final": "Time for a new fence?",
+  "footer": "Tornado Fence Company \u00b7 North County San Diego \u00b7 CA License #974886"
+ }
+]
