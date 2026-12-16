@@ -4,7 +4,7 @@
 reusing the styles and GSAP/Lenis animation of `demos/dobbs-roofing/index.html`.
 
 Each lead in the JSON needs the fields shown in `example-leads.json`:
-slug, kind ("drywall" or "fence" logo mark; add more in MARKS), name, short, accent, accent_ink, ghost,
+slug, kind ("drywall", "fence", or anything else for a house mark), name, short, accent, accent_ink, ghost,
 phone, email, eyebrow, headline (3 short lines that fit), lede, trust, facts (4), svc_title, svc_lede,
 services (5, icon keys from ICONS), cta_card, steps (3), big, big_label, area_title, area_lede, towns,
 final, footer.
