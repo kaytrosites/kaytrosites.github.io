@@ -1,0 +1,976 @@
+[
+ {
+  "slug": "victory-flooring",
+  "kind": "build",
+  "name": "Victory Flooring Inc.",
+  "short": "Victory Flooring",
+  "accent": "#7a4fd6",
+  "accent_ink": "#ffffff",
+  "ghost": "FLOORS",
+  "phone": "(619) 253-9278",
+  "email": "victoryflooringinc@gmail.com",
+  "eyebrow": "San Diego County flooring installers",
+  "headline": [
+   "Tile, hardwood,",
+   "vinyl plank.",
+   "Laid right."
+  ],
+  "lede": "Residential and commercial flooring installation across San Diego County: carpet, laminate, hardwood, tile, stone, sheet vinyl and luxury vinyl plank.",
+  "trust": "33 years of experience \u00b7 San Diego County",
+  "facts": [
+   [
+    "33 yrs",
+    "Of flooring experience"
+   ],
+   [
+    "Res + Comm",
+    "Homes and businesses"
+   ],
+   [
+    "7 days",
+    "Open Mon-Sat and Sunday"
+   ],
+   [
+    "Free quote",
+    "Call or email to start"
+   ]
+  ],
+  "svc_title": "Every kind of floor.",
+  "svc_lede": "From one bathroom of tile to a whole house of plank, the floor should look good and stay flat for years.",
+  "services": [
+   [
+    "slab",
+    "Luxury vinyl plank",
+    "Waterproof plank that looks like wood and holds up to kids and pets."
+   ],
+   [
+    "wall",
+    "Ceramic & porcelain tile",
+    "Kitchens, bathrooms and entries, set level with clean grout lines."
+   ],
+   [
+    "frame",
+    "Hardwood & laminate",
+    "Warm wood looks for living rooms, bedrooms and halls."
+   ],
+   [
+    "texture",
+    "Carpet & sheet vinyl",
+    "Soft carpet for bedrooms and sheet vinyl where it makes sense."
+   ],
+   [
+    "building",
+    "Commercial flooring",
+    "Offices, shops and rentals, installed on a schedule that works."
+   ]
+  ],
+  "cta_card": "New floors<br>coming?",
+  "steps": [
+   [
+    "You reach out",
+    "Call or email with the rooms and the look you want."
+   ],
+   [
+    "Get a price",
+    "A clear quote for materials and labor before work starts."
+   ],
+   [
+    "Floors in",
+    "Installed, trimmed out and cleaned up, ready to walk on."
+   ]
+  ],
+  "big": "33 yrs",
+  "big_label": "of experience installing floors",
+  "area_title": "All of San Diego County.",
+  "area_lede": "Homes and businesses across the county. Call to check your area.",
+  "towns": [
+   "San Diego",
+   "Chula Vista",
+   "National City",
+   "La Mesa",
+   "El Cajon",
+   "Santee",
+   "Poway",
+   "Escondido"
+  ],
+  "final": "Ready for new floors?",
+  "footer": "Victory Flooring Inc. \u00b7 San Diego County"
+ },
+ {
+  "slug": "fras-v-painting",
+  "kind": "build",
+  "name": "Fras V Painting and Cleaning Service",
+  "short": "Fras V Painting",
+  "accent": "#2a7fd4",
+  "accent_ink": "#ffffff",
+  "ghost": "PAINT",
+  "phone": "(619) 339-4665",
+  "email": "franciscovas79@gmail.com",
+  "eyebrow": "San Diego painting since 2015",
+  "headline": [
+   "Fresh paint,",
+   "inside and out.",
+   "Clean finish."
+  ],
+  "lede": "Interior and exterior painting for San Diego homes and businesses, plus home cleaning when the job is done.",
+  "trust": "Since 2015 \u00b7 San Diego, CA",
+  "facts": [
+   [
+    "Since 2015",
+    "Painting San Diego"
+   ],
+   [
+    "Interior",
+    "Rooms, trim, ceilings"
+   ],
+   [
+    "Exterior",
+    "Homes and buildings"
+   ],
+   [
+    "Free quote",
+    "Ask for yours"
+   ]
+  ],
+  "svc_title": "Painting and cleaning, one call.",
+  "svc_lede": "A crew that paints your place and leaves it clean, so you get your home back the same day.",
+  "services": [
+   [
+    "wall",
+    "Interior painting",
+    "Walls, ceilings and trim with sharp lines and no drips on the floor."
+   ],
+   [
+    "building",
+    "Exterior painting",
+    "Prep, prime and paint that stands up to the San Diego sun."
+   ],
+   [
+    "search",
+    "Residential & commercial",
+    "Houses, apartments, offices and storefronts."
+   ],
+   [
+    "drop",
+    "Home cleaning",
+    "Cleaning service to finish the job or keep the place fresh."
+   ],
+   [
+    "tools",
+    "Prep work",
+    "Patching, sanding and taping before a drop of paint goes on."
+   ]
+  ],
+  "cta_card": "Free<br>quote.",
+  "steps": [
+   [
+    "You call",
+    "Tell us the rooms or the outside of the house."
+   ],
+   [
+    "We quote it",
+    "A clear price before we start, with no surprises later."
+   ],
+   [
+    "We paint & clean",
+    "Painted, touched up and cleaned before we leave."
+   ]
+  ],
+  "big": "2015",
+  "big_label": "painting San Diego homes since",
+  "area_title": "Local to San Diego.",
+  "area_lede": "Serving San Diego homes and businesses. Call to check your area.",
+  "towns": [
+   "San Diego",
+   "City Heights",
+   "North Park",
+   "La Mesa",
+   "Lemon Grove",
+   "National City",
+   "Chula Vista",
+   "El Cajon"
+  ],
+  "final": "Time for fresh paint?",
+  "footer": "Fras V Painting and Cleaning Service \u00b7 San Diego, CA"
+ },
+ {
+  "slug": "tro-masonry",
+  "kind": "build",
+  "name": "T.R.O Masonry, Inc.",
+  "short": "T.R.O Masonry",
+  "accent": "#b5652d",
+  "accent_ink": "#ffffff",
+  "ghost": "MASONRY",
+  "phone": "(760) 468-2606",
+  "email": "tromasonryinc@gmail.com",
+  "eyebrow": "Masonry & outdoor living \u00b7 Fallbrook",
+  "headline": [
+   "Block, brick,",
+   "pavers & stone.",
+   "Built solid."
+  ],
+  "lede": "Structural masonry, pavers, patios, outdoor kitchens, fire pits and fireplaces across San Diego County and the Inland Empire.",
+  "trust": "Fallbrook, CA \u00b7 San Diego County & Inland Empire",
+  "facts": [
+   [
+    "Masonry",
+    "Structural block and brick"
+   ],
+   [
+    "Pavers",
+    "Patios and walkways"
+   ],
+   [
+    "Outdoor",
+    "Kitchens, BBQs, fire pits"
+   ],
+   [
+    "Free",
+    "In-home consultation"
+   ]
+  ],
+  "svc_title": "Outdoor spaces that last.",
+  "svc_lede": "Retaining walls that hold, patios that drain, and a backyard you actually want to sit in.",
+  "services": [
+   [
+    "wall",
+    "Structural masonry",
+    "Block and retaining walls, brick and stone work built to code."
+   ],
+   [
+    "slab",
+    "Pavers & patios",
+    "Paver patios, driveways and flagstone paths laid flat and tight."
+   ],
+   [
+    "building",
+    "Outdoor kitchens",
+    "BBQ islands and outdoor kitchens with counters that last."
+   ],
+   [
+    "roof",
+    "Pergolas",
+    "Shade over the patio so the yard works in July too."
+   ],
+   [
+    "tools",
+    "Fire pits & fireplaces",
+    "Gas or wood, built in stone or block."
+   ]
+  ],
+  "cta_card": "Plan your<br>backyard.",
+  "steps": [
+   [
+    "You call",
+    "Tell us what you want to build and where."
+   ],
+   [
+    "Free consultation",
+    "We come out, look at the space and talk options."
+   ],
+   [
+    "We build it",
+    "Footings, block, stone and pavers, done and cleaned up."
+   ]
+  ],
+  "big": "Free",
+  "big_label": "in-home consultation for your project",
+  "area_title": "San Diego County & the Inland Empire.",
+  "area_lede": "Based in Fallbrook. Call to check your area.",
+  "towns": [
+   "Fallbrook",
+   "Bonsall",
+   "Vista",
+   "Oceanside",
+   "Escondido",
+   "Valley Center",
+   "Temecula",
+   "San Marcos"
+  ],
+  "final": "Ready to build outside?",
+  "footer": "T.R.O Masonry, Inc. \u00b7 Fallbrook, CA"
+ },
+ {
+  "slug": "alfredos-roofing",
+  "kind": "build",
+  "name": "Alfredo's Roofing",
+  "short": "Alfredo's Roofing",
+  "accent": "#c23b3b",
+  "accent_ink": "#ffffff",
+  "ghost": "ROOFING",
+  "phone": "(760) 473-2667",
+  "email": "alfredoroofing64@gmail.com",
+  "eyebrow": "Family-owned roofing \u00b7 Escondido",
+  "headline": [
+   "New roofs,",
+   "new gutters,",
+   "no leaks."
+  ],
+  "lede": "Residential, commercial and new construction roofing, plus seamless gutters, from a family-owned roofer based in Escondido.",
+  "trust": "Family-owned \u00b7 Since 2016",
+  "facts": [
+   [
+    "Since 2016",
+    "Alfredo's Roofing"
+   ],
+   [
+    "Family",
+    "Owned and run"
+   ],
+   [
+    "Roofs",
+    "Res, comm, new build"
+   ],
+   [
+    "Gutters",
+    "Seamless installs"
+   ]
+  ],
+  "svc_title": "Top to bottom.",
+  "svc_lede": "A roof that keeps the rain out and gutters that send it where it belongs.",
+  "services": [
+   [
+    "roof",
+    "Residential roofing",
+    "Repairs, re-roofs and replacements for homes."
+   ],
+   [
+    "building",
+    "Commercial roofing",
+    "Roofing for shops, offices and commercial buildings."
+   ],
+   [
+    "frame",
+    "New construction",
+    "Roofs for new builds, framed to finish."
+   ],
+   [
+    "drop",
+    "Seamless gutters",
+    "Installation, replacement and repair of seamless gutters."
+   ],
+   [
+    "search",
+    "Gutter cleaning",
+    "Cleaned out before the rain so water drains the right way."
+   ]
+  ],
+  "cta_card": "Roof<br>leaking?",
+  "steps": [
+   [
+    "You call",
+    "Tell us what's going on with the roof or gutters."
+   ],
+   [
+    "We inspect",
+    "We take a look and give you a clear price."
+   ],
+   [
+    "We fix it",
+    "Roof and gutters done, debris hauled away."
+   ]
+  ],
+  "big": "18",
+  "big_label": "cities served across San Diego County",
+  "area_title": "San Diego & surrounding areas.",
+  "area_lede": "From Oceanside to Imperial Beach.",
+  "towns": [
+   "Escondido",
+   "San Marcos",
+   "Vista",
+   "Oceanside",
+   "Carlsbad",
+   "Encinitas",
+   "Poway",
+   "San Diego",
+   "El Cajon",
+   "Chula Vista"
+  ],
+  "final": "Need a roofer?",
+  "footer": "Alfredo's Roofing \u00b7 Escondido, CA"
+ },
+ {
+  "slug": "andys-rain-gutters",
+  "kind": "build",
+  "name": "Andy's Rain Gutters",
+  "short": "Andy's Rain Gutters",
+  "accent": "#2c8fb8",
+  "accent_ink": "#ffffff",
+  "ghost": "GUTTERS",
+  "phone": "(760) 644-0662",
+  "email": "andysraingutters@gmail.com",
+  "eyebrow": "Rain gutters \u00b7 North County & Temecula",
+  "headline": [
+   "Gutters that",
+   "move the water",
+   "off your home."
+  ],
+  "lede": "Gutter installation, replacement, leaf screens and downspouts for homes from Escondido to Temecula. Over 25 years of experience.",
+  "trust": "25+ years of experience \u00b7 Escondido & Temecula",
+  "facts": [
+   [
+    "25+ yrs",
+    "Installing gutters"
+   ],
+   [
+    "Install",
+    "New gutter systems"
+   ],
+   [
+    "Screens",
+    "Leaf guards"
+   ],
+   [
+    "Free",
+    "Estimates"
+   ]
+  ],
+  "svc_title": "Rain gutters, start to finish.",
+  "svc_lede": "Gutters and downspouts sized for your roof and matched to the look of your home.",
+  "services": [
+   [
+    "roof",
+    "Gutter installation",
+    "New gutters measured and hung to drain the right way."
+   ],
+   [
+    "tools",
+    "Replacements",
+    "Old, sagging or leaking gutters swapped for new ones."
+   ],
+   [
+    "texture",
+    "Leaf screens",
+    "Keep leaves out so gutters keep flowing."
+   ],
+   [
+    "drop",
+    "Downspouts",
+    "Water carried down and away from your foundation."
+   ],
+   [
+    "search",
+    "Free estimates",
+    "We measure and give you a clear price."
+   ]
+  ],
+  "cta_card": "Free gutter<br>estimate.",
+  "steps": [
+   [
+    "You call",
+    "Tell us about your home and what's wrong."
+   ],
+   [
+    "Free estimate",
+    "We measure and quote the job."
+   ],
+   [
+    "We install",
+    "Gutters up, downspouts on, mess cleaned up."
+   ]
+  ],
+  "big": "25+",
+  "big_label": "years of gutter experience",
+  "area_title": "North County & southwest Riverside.",
+  "area_lede": "Escondido to Temecula and down the coast.",
+  "towns": [
+   "Escondido",
+   "San Marcos",
+   "Vista",
+   "Oceanside",
+   "Carlsbad",
+   "Encinitas",
+   "Poway",
+   "Fallbrook",
+   "Temecula",
+   "Murrieta"
+  ],
+  "final": "Gutters overflowing?",
+  "footer": "Andy's Rain Gutters \u00b7 Escondido & Temecula"
+ },
+ {
+  "slug": "fuentes-rain-gutters",
+  "kind": "build",
+  "name": "Fuentes Rain Gutters Inc.",
+  "short": "Fuentes Rain Gutters",
+  "accent": "#4c9a3a",
+  "accent_ink": "#ffffff",
+  "ghost": "FUENTES",
+  "phone": "(760) 484-2387",
+  "email": "fuentesraingutters@gmail.com",
+  "eyebrow": "Rain gutters \u00b7 Escondido",
+  "headline": [
+   "Custom gutters",
+   "made for",
+   "your home."
+  ],
+  "lede": "Custom rain gutter installation, repair, removal and cleaning, serving San Diego County and the surrounding area.",
+  "trust": "Escondido, CA \u00b7 San Diego County",
+  "facts": [
+   [
+    "Custom",
+    "Gutter installs"
+   ],
+   [
+    "Colors",
+    "Many to choose from"
+   ],
+   [
+    "Repair",
+    "And removal"
+   ],
+   [
+    "Cleaning",
+    "Before the rain"
+   ]
+  ],
+  "svc_title": "Gutters done right the first time.",
+  "svc_lede": "Many colors and materials, installed to match your home and drain the right way.",
+  "services": [
+   [
+    "roof",
+    "Gutter installation",
+    "Custom gutters designed to complement your home."
+   ],
+   [
+    "tools",
+    "Repairs",
+    "Leaks, sagging sections and loose hangers fixed."
+   ],
+   [
+    "patch",
+    "Removal",
+    "Old gutters taken down and hauled away."
+   ],
+   [
+    "search",
+    "Gutter cleaning",
+    "Cleared out so water flows before the next storm."
+   ],
+   [
+    "drop",
+    "Downspouts",
+    "Water carried away from walls and foundation."
+   ]
+  ],
+  "cta_card": "Get a<br>quote.",
+  "steps": [
+   [
+    "You reach out",
+    "Call or email with your address and what you need."
+   ],
+   [
+    "We quote it",
+    "We look at the roofline and give you a price."
+   ],
+   [
+    "We install",
+    "Gutters up, checked for flow, area cleaned."
+   ]
+  ],
+  "big": "1 call",
+  "big_label": "for install, repair or cleaning",
+  "area_title": "San Diego County.",
+  "area_lede": "Based in Escondido, serving the county and surrounding area.",
+  "towns": [
+   "Escondido",
+   "San Marcos",
+   "Vista",
+   "Valley Center",
+   "Poway",
+   "Ramona",
+   "Oceanside",
+   "San Diego"
+  ],
+  "final": "Need new gutters?",
+  "footer": "Fuentes Rain Gutters Inc. \u00b7 Escondido, CA"
+ },
+ {
+  "slug": "hal-larsen-framing",
+  "kind": "build",
+  "name": "Hal Larsen Construction Custom Framing",
+  "short": "HL Construction",
+  "accent": "#d18a1f",
+  "accent_ink": "#151310",
+  "ghost": "FRAMING",
+  "phone": "(760) 940-8333",
+  "email": "HLCFraming@gmail.com",
+  "eyebrow": "Custom framing \u00b7 San Diego County",
+  "headline": [
+   "Custom homes",
+   "start with",
+   "a true frame."
+  ],
+  "lede": "Custom framing for mid, upscale and high-end homes across San Diego County, run by Hal Larsen.",
+  "trust": "Run by Hal Larsen \u00b7 San Diego County",
+  "facts": [
+   [
+    "~20 yrs",
+    "Hal's experience"
+   ],
+   [
+    "10+ yrs",
+    "In business"
+   ],
+   [
+    "Custom",
+    "High-end homes"
+   ],
+   [
+    "Consulting",
+    "For builders"
+   ]
+  ],
+  "svc_title": "Framing builders can count on.",
+  "svc_lede": "Square, plumb and on schedule, so every trade after framing has an easier job.",
+  "services": [
+   [
+    "frame",
+    "Custom framing",
+    "Framing for custom homes, from mid-range to high-end."
+   ],
+   [
+    "roof",
+    "Roof framing",
+    "Rafters and trusses set for complex rooflines."
+   ],
+   [
+    "search",
+    "Consultations",
+    "Framing consulting for builders and owners."
+   ],
+   [
+    "building",
+    "Builder partner",
+    "Working with builders to keep projects moving."
+   ],
+   [
+    "tools",
+    "Trade referrals",
+    "Referrals to trusted trades for the rest of the build."
+   ]
+  ],
+  "cta_card": "Framing<br>bid?",
+  "steps": [
+   [
+    "Send plans",
+    "Email the plans and your schedule."
+   ],
+   [
+    "Get a bid",
+    "A clear framing bid you can plan around."
+   ],
+   [
+    "We frame",
+    "Walls and roof framed square and on time."
+   ]
+  ],
+  "big": "~20 yrs",
+  "big_label": "of framing experience for Hal",
+  "area_title": "All of San Diego County.",
+  "area_lede": "Custom homes from the coast to the backcountry.",
+  "towns": [
+   "Vista",
+   "Carlsbad",
+   "Rancho Santa Fe",
+   "Encinitas",
+   "Del Mar",
+   "Poway",
+   "Escondido",
+   "La Jolla"
+  ],
+  "final": "Got a custom home to frame?",
+  "footer": "Hal Larsen Construction Custom Framing \u00b7 San Diego County"
+ },
+ {
+  "slug": "sd-paverscape",
+  "kind": "build",
+  "name": "San Diego Paverscape Landscape Construction",
+  "short": "SD Paverscape",
+  "accent": "#3f8f6b",
+  "accent_ink": "#ffffff",
+  "ghost": "PAVERS",
+  "phone": "(619) 850-7509",
+  "email": "lvindeljr@sdpaverscape.com",
+  "eyebrow": "Pavers & landscape construction \u00b7 San Diego",
+  "headline": [
+   "Pavers, walls",
+   "and patios",
+   "built to last."
+  ],
+  "lede": "Paver driveways, patios, walkways, retaining walls, fire pits, synthetic turf and xeriscape for homes and businesses in San Diego.",
+  "trust": "CA Contractor License #910248",
+  "facts": [
+   [
+    "#910248",
+    "CA contractor license"
+   ],
+   [
+    "Pavers",
+    "Driveways and patios"
+   ],
+   [
+    "Walls",
+    "Retaining walls"
+   ],
+   [
+    "Turf",
+    "Synthetic and xeriscape"
+   ]
+  ],
+  "svc_title": "Front yard to backyard.",
+  "svc_lede": "Hardscape and landscape built together, so the whole yard fits.",
+  "services": [
+   [
+    "slab",
+    "Paver driveways",
+    "Driveways laid on a solid base that won't sink or shift."
+   ],
+   [
+    "wall",
+    "Retaining walls",
+    "Walls that hold the slope and look good doing it."
+   ],
+   [
+    "tools",
+    "Patios & fire pits",
+    "Backyard patios with fire pits and steps."
+   ],
+   [
+    "texture",
+    "Synthetic turf & xeriscape",
+    "Low-water yards that stay green and tidy."
+   ],
+   [
+    "drop",
+    "Drain systems",
+    "Drainage so water leaves the yard, not the house."
+   ]
+  ],
+  "cta_card": "Plan your<br>yard.",
+  "steps": [
+   [
+    "You call",
+    "Tell us about the yard and what you want."
+   ],
+   [
+    "We design it",
+    "Layout, materials and a clear price."
+   ],
+   [
+    "We build it",
+    "Base, pavers, walls and turf, finished clean."
+   ]
+  ],
+  "big": "#910248",
+  "big_label": "California contractor license",
+  "area_title": "San Diego & South Bay.",
+  "area_lede": "Residential and commercial. Call to check your area.",
+  "towns": [
+   "San Diego",
+   "Chula Vista",
+   "Otay Mesa",
+   "Bonita",
+   "National City",
+   "Lemon Grove",
+   "La Mesa",
+   "Spring Valley"
+  ],
+  "final": "Ready for a new yard?",
+  "footer": "San Diego Paverscape Landscape Construction \u00b7 CA Lic. #910248"
+ },
+ {
+  "slug": "advantage-home-resolution",
+  "kind": "build",
+  "name": "Advantage Home Resolution LLC",
+  "short": "Advantage Home",
+  "accent": "#1f6fb2",
+  "accent_ink": "#ffffff",
+  "ghost": "BUILD",
+  "phone": "(858) 243-6217",
+  "email": "advantagehomeresolutions@gmail.com",
+  "eyebrow": "General contracting \u00b7 San Diego County",
+  "headline": [
+   "Framing",
+   "to finish,",
+   "one call."
+  ],
+  "lede": "General contracting, renovations, kitchen and bath remodels, painting, carpentry and HVAC, serving San Diego County with 25+ years of experience.",
+  "trust": "CA License #1153788 \u00b7 25+ years of experience",
+  "facts": [
+   [
+    "#1153788",
+    "CA contractor license"
+   ],
+   [
+    "25+ yrs",
+    "Of experience"
+   ],
+   [
+    "Remodels",
+    "Kitchen and bath"
+   ],
+   [
+    "HVAC",
+    "And refrigeration"
+   ]
+  ],
+  "svc_title": "One crew for the whole job.",
+  "svc_lede": "Structural work, finish work and the trades in between, coordinated by one contractor.",
+  "services": [
+   [
+    "frame",
+    "General contracting",
+    "Framing, sheathing, structural work and full project coordination."
+   ],
+   [
+    "building",
+    "Kitchen & bath",
+    "Kitchen and bath remodels, fixtures and interior upgrades."
+   ],
+   [
+    "gate",
+    "Doors, windows & trim",
+    "Door and window installs, baseboards and crown molding."
+   ],
+   [
+    "fence",
+    "Carpentry & fencing",
+    "Wood fencing, siding, fascia and exterior carpentry."
+   ],
+   [
+    "wall",
+    "Painting & HVAC",
+    "Painting, plus HVAC and refrigeration service."
+   ]
+  ],
+  "cta_card": "Start your<br>project.",
+  "steps": [
+   [
+    "You call",
+    "Tell us what you want built or fixed."
+   ],
+   [
+    "We plan it",
+    "Scope, schedule and a clear price."
+   ],
+   [
+    "We build it",
+    "One contractor coordinating every step."
+   ]
+  ],
+  "big": "25+",
+  "big_label": "years of construction experience",
+  "area_title": "Serving San Diego County.",
+  "area_lede": "Based in East County. Call to check your area.",
+  "towns": [
+   "El Cajon",
+   "La Mesa",
+   "Santee",
+   "Lakeside",
+   "Spring Valley",
+   "San Diego",
+   "Chula Vista",
+   "Poway"
+  ],
+  "final": "Got a project in mind?",
+  "footer": "Advantage Home Resolution LLC \u00b7 CA License #1153788"
+ },
+ {
+  "slug": "woodworks-unlimited",
+  "kind": "build",
+  "name": "Woodworks Unlimited",
+  "short": "Woodworks Unlimited",
+  "accent": "#8a5a2b",
+  "accent_ink": "#ffffff",
+  "ghost": "CABINETS",
+  "phone": "(619) 448-2040",
+  "email": "dennis@woodworksunltd.net",
+  "eyebrow": "Custom cabinets \u00b7 El Cajon \u00b7 Since 1989",
+  "headline": [
+   "Cabinets",
+   "built to fit",
+   "your home."
+  ],
+  "lede": "Custom kitchens, bathroom vanities, entertainment units, bookcases and home offices. European-style and face-frame cabinets, serving Southern California since 1989.",
+  "trust": "Since 1989 \u00b7 CA Contractor's License #712341",
+  "facts": [
+   [
+    "1989",
+    "Building cabinets since"
+   ],
+   [
+    "#712341",
+    "CA contractor license"
+   ],
+   [
+    "Custom",
+    "Made to fit"
+   ],
+   [
+    "Ask for Dennis",
+    "Talk to the shop"
+   ]
+  ],
+  "svc_title": "Cabinets made for your space.",
+  "svc_lede": "Built to fit the room, not pulled off a shelf.",
+  "services": [
+   [
+    "building",
+    "Kitchens",
+    "Custom kitchen cabinets, European-style or face frame."
+   ],
+   [
+    "drop",
+    "Bathroom vanities",
+    "Vanities sized and finished for your bathroom."
+   ],
+   [
+    "wall",
+    "Entertainment units",
+    "Built-ins for the TV, speakers and everything else."
+   ],
+   [
+    "frame",
+    "Bookcases & home offices",
+    "Shelving and desks that turn a room into an office."
+   ],
+   [
+    "tools",
+    "Garage storage",
+    "Cabinets that get the garage organized."
+   ]
+  ],
+  "cta_card": "Talk<br>cabinets.",
+  "steps": [
+   [
+    "You call",
+    "Ask for Dennis and tell him about the room."
+   ],
+   [
+    "We design",
+    "Layout, style and finish, with a clear price."
+   ],
+   [
+    "We build & install",
+    "Built in our El Cajon shop, installed in your home."
+   ]
+  ],
+  "big": "35+ yrs",
+  "big_label": "building custom cabinets",
+  "area_title": "Southern California.",
+  "area_lede": "From our shop in El Cajon. Call to check your area.",
+  "towns": [
+   "El Cajon",
+   "La Mesa",
+   "Santee",
+   "Lakeside",
+   "San Diego",
+   "Poway",
+   "Chula Vista",
+   "Alpine"
+  ],
+  "final": "Ready for custom cabinets?",
+  "footer": "Woodworks Unlimited \u00b7 1013 Vernon Way, El Cajon \u00b7 CA Lic. #712341"
+ }
+]
