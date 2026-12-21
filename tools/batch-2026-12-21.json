@@ -1,0 +1,293 @@
+[
+ {
+  "slug": "rs-concrete",
+  "kind": "build",
+  "name": "RS Concrete",
+  "short": "RS Concrete",
+  "accent": "#5b6fd1",
+  "accent_ink": "#ffffff",
+  "ghost": "CONCRETE",
+  "phone": "(760) 222-0195",
+  "email": "rsconcrete18@gmail.com",
+  "eyebrow": "Escondido concrete contractor \u00b7 C-8 licensed",
+  "headline": [
+   "Driveways,",
+   "patios, sidewalks.",
+   "Poured right."
+  ],
+  "lede": "Concrete driveways, backyards, sidewalks and pool surrounds across San Diego County, from a local Escondido crew with over 20 years in the trade.",
+  "trust": "Ask for Rudy \u00b7 License #1112233 \u00b7 Escondido, CA",
+  "facts": [
+   [
+    "20+ yrs",
+    "In the concrete trade"
+   ],
+   [
+    "#1112233",
+    "CA contractor license"
+   ],
+   [
+    "Ask for Rudy",
+    "Talk to the owner"
+   ],
+   [
+    "7 days",
+    "Open every day of the week"
+   ]
+  ],
+  "svc_title": "Concrete for every part of the yard.",
+  "svc_lede": "Out front, out back or around the pool, the slab should be flat, drain right and hold up for years.",
+  "services": [
+   [
+    "slab",
+    "Driveways",
+    "New and replacement driveways, formed and finished to last."
+   ],
+   [
+    "tools",
+    "Backyards",
+    "Patios and backyard slabs for outdoor living space."
+   ],
+   [
+    "frame",
+    "Sidewalks",
+    "Walkways and sidewalks, poured straight and level."
+   ],
+   [
+    "pool",
+    "Pool areas",
+    "Concrete around the pool that looks clean and stays put."
+   ],
+   [
+    "search",
+    "Free quotes",
+    "Call or email to set up a quote or an appointment."
+   ]
+  ],
+  "cta_card": "Need new<br>concrete?",
+  "steps": [
+   [
+    "You reach out",
+    "Call, text or email Rudy with what you want poured."
+   ],
+   [
+    "Get a quote",
+    "A clear price before any forms go down."
+   ],
+   [
+    "We pour it",
+    "Formed, poured, finished and cleaned up."
+   ]
+  ],
+  "big": "20+",
+  "big_label": "years of experience in the concrete trade",
+  "area_title": "Escondido and San Diego County.",
+  "area_lede": "Based in Escondido and working across the county, including Oceanside and Carlsbad.",
+  "towns": [
+   "Escondido",
+   "Oceanside",
+   "Carlsbad",
+   "San Marcos",
+   "Vista",
+   "Valley Center",
+   "Poway",
+   "San Diego"
+  ],
+  "final": "Ready for new concrete?",
+  "footer": "RS Concrete \u00b7 Escondido, CA \u00b7 License #1112233"
+ },
+ {
+  "slug": "sk-concrete",
+  "kind": "build",
+  "name": "SK Concrete",
+  "short": "SK Concrete",
+  "accent": "#e8622c",
+  "accent_ink": "#ffffff",
+  "ghost": "PATIOS",
+  "phone": "(619) 933-5133",
+  "email": "Khouliconcrete@gmail.com",
+  "eyebrow": "San Diego residential concrete \u00b7 C-8 licensed",
+  "headline": [
+   "Driveways,",
+   "patios & courts.",
+   "Built solid."
+  ],
+  "lede": "Residential concrete across San Diego County: driveways, stamped patios, retaining walls, ADU foundations and backyard pickleball courts.",
+  "trust": "License #1025840 \u00b7 Licensed & insured",
+  "facts": [
+   [
+    "#1025840",
+    "CA contractor license"
+   ],
+   [
+    "Stamped",
+    "Decorative patios"
+   ],
+   [
+    "Courts",
+    "Backyard pickleball"
+   ],
+   [
+    "Free quote",
+    "Call or email to start"
+   ]
+  ],
+  "svc_title": "From demo to the final broom finish.",
+  "svc_lede": "Old concrete out, new concrete in. One crew handles the tear-out, the forms and the pour.",
+  "services": [
+   [
+    "slab",
+    "Concrete driveways",
+    "New driveways and replacements, built for daily traffic."
+   ],
+   [
+    "texture",
+    "Stamped patios",
+    "Decorative stamped concrete for the backyard."
+   ],
+   [
+    "tools",
+    "Pickleball courts",
+    "Backyard courts, poured flat and ready to play."
+   ],
+   [
+    "building",
+    "ADU foundations",
+    "Foundations for ADUs and home additions."
+   ],
+   [
+    "wall",
+    "Retaining walls",
+    "Walls that hold the hillside and look good doing it."
+   ]
+  ],
+  "cta_card": "Concrete<br>project?",
+  "steps": [
+   [
+    "You call",
+    "Tell us what you want built and where."
+   ],
+   [
+    "Free estimate",
+    "We look at the site and give you a written price."
+   ],
+   [
+    "We build it",
+    "Demo, forms, pour and finish, with the site cleaned up."
+   ]
+  ],
+  "big": "C-8",
+  "big_label": "Licensed concrete contractor \u00b7 #1025840",
+  "area_title": "All of San Diego County.",
+  "area_lede": "Mon-Fri 7AM-6PM, Saturday 8AM-4PM.",
+  "towns": [
+   "San Diego",
+   "La Jolla",
+   "Del Mar",
+   "Encinitas",
+   "Carlsbad",
+   "Poway",
+   "Lakeside",
+   "El Cajon"
+  ],
+  "final": "Ready to pour?",
+  "footer": "SK Concrete \u00b7 San Diego County \u00b7 License #1025840"
+ },
+ {
+  "slug": "oirasec",
+  "kind": "build",
+  "name": "Oirasec.co",
+  "short": "Oirasec.co",
+  "accent": "#9b3d8f",
+  "accent_ink": "#ffffff",
+  "ghost": "BUILD",
+  "phone": "(619) 578-4659",
+  "email": "oirasec.co@gmail.com",
+  "eyebrow": "San Diego general contractor \u00b7 B licensed",
+  "headline": [
+   "Remodels.",
+   "Additions.",
+   "New builds."
+  ],
+  "lede": "Residential and commercial remodels, room additions and new construction across San Diego, run start to finish by owner Cesario Cabrera-Ayala.",
+  "trust": "General Contractor Lic #1021830 \u00b7 San Diego",
+  "facts": [
+   [
+    "10+ yrs",
+    "Working in construction"
+   ],
+   [
+    "#1021830",
+    "B general contractor license"
+   ],
+   [
+    "Res + Comm",
+    "Homes and businesses"
+   ],
+   [
+    "Free quote",
+    "Call or email to start"
+   ]
+  ],
+  "svc_title": "Small remodel to a whole new house.",
+  "svc_lede": "From a bathroom after water damage to a two-story home on an empty lot, one contractor manages the whole job.",
+  "services": [
+   [
+    "patch",
+    "Remodels",
+    "Kitchens, bathrooms and whole-house updates."
+   ],
+   [
+    "frame",
+    "Room additions",
+    "Add a bedroom, a bathroom or a master suite."
+   ],
+   [
+    "building",
+    "New construction",
+    "New homes and companion units built from the ground up."
+   ],
+   [
+    "wall",
+    "Commercial projects",
+    "Retail and restaurant remodels and conversions."
+   ],
+   [
+    "search",
+    "Construction management",
+    "One point of contact from plans to final walkthrough."
+   ]
+  ],
+  "cta_card": "Planning a<br>project?",
+  "steps": [
+   [
+    "You reach out",
+    "Call or email Cesario about what you want to build."
+   ],
+   [
+    "Free estimate",
+    "A clear scope and price before work starts."
+   ],
+   [
+    "We build it",
+    "Managed start to finish, on time and on budget."
+   ]
+  ],
+  "big": "10+",
+  "big_label": "years working in construction",
+  "area_title": "Serving all of San Diego.",
+  "area_lede": "Homes and businesses across the city and county.",
+  "towns": [
+   "San Diego",
+   "Spring Valley",
+   "Chula Vista",
+   "National City",
+   "La Mesa",
+   "El Cajon",
+   "Lemon Grove",
+   "Santee"
+  ],
+  "final": "Have a project in mind?",
+  "footer": "Oirasec.co \u00b7 San Diego, CA \u00b7 Lic #1021830"
+ }
+]
