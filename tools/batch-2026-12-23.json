@@ -1,0 +1,390 @@
+[
+ {
+  "slug": "team-c-construction",
+  "kind": "build",
+  "name": "Team C Construction",
+  "short": "Team C",
+  "accent": "#c7432b",
+  "accent_ink": "#ffffff",
+  "ghost": "CONCRETE",
+  "phone": "(619) 579-6572",
+  "email": "teresa@teamcinc.com",
+  "eyebrow": "El Cajon concrete contractor \u00b7 licensed since 1993",
+  "headline": [
+   "Concrete work",
+   "for homes and",
+   "job sites."
+  ],
+  "lede": "Residential and commercial concrete from an El Cajon contractor licensed in California since 1993, carrying $1,000,000 in liability insurance.",
+  "trust": "CA License #668564 \u00b7 El Cajon, CA",
+  "facts": [
+   [
+    "1993",
+    "Licensed in California since"
+   ],
+   [
+    "#668564",
+    "A, B, C-8 and C-29 license"
+   ],
+   [
+    "$1M",
+    "Liability insurance"
+   ],
+   [
+    "Res + Comm",
+    "Homes and commercial sites"
+   ]
+  ],
+  "svc_title": "Residential and commercial.",
+  "svc_lede": "From a driveway at home to concrete on a commercial job, one licensed crew pours it and finishes it.",
+  "services": [
+   [
+    "slab",
+    "Residential concrete",
+    "Driveways, patios, walkways and slabs for San Diego County homes."
+   ],
+   [
+    "building",
+    "Commercial concrete",
+    "Concrete for commercial projects, built to spec and on schedule."
+   ],
+   [
+    "wall",
+    "Masonry",
+    "Block and masonry work under the company's C-29 classification."
+   ],
+   [
+    "build",
+    "General engineering",
+    "Licensed for general engineering and general building work."
+   ],
+   [
+    "search",
+    "Estimates",
+    "Call the office to talk through your project."
+   ]
+  ],
+  "cta_card": "Concrete<br>project?",
+  "steps": [
+   [
+    "Call the office",
+    "Tell us what you're building and where."
+   ],
+   [
+    "Get a price",
+    "A clear quote before any forms go down."
+   ],
+   [
+    "We pour it",
+    "Formed, poured, finished and cleaned up."
+   ]
+  ],
+  "big": "30+",
+  "big_label": "years holding a California contractor license",
+  "area_title": "Based in El Cajon.",
+  "area_lede": "Serving San Diego County from East County. Call to confirm your project location.",
+  "towns": [
+   "El Cajon",
+   "Santee",
+   "La Mesa",
+   "Lakeside",
+   "Spring Valley",
+   "San Diego",
+   "Poway",
+   "Chula Vista"
+  ],
+  "final": "Got a concrete job?",
+  "footer": "Team C Construction \u00b7 El Cajon, CA \u00b7 CA License #668564"
+ },
+ {
+  "slug": "davalos-roofing",
+  "kind": "build",
+  "name": "Davalos Roofing",
+  "short": "Davalos Roofing",
+  "accent": "#d9752b",
+  "accent_ink": "#141210",
+  "ghost": "ROOFING",
+  "phone": "(760) 807-1731",
+  "email": "davalosroofing@gmail.com",
+  "eyebrow": "Family-owned San Diego County roofer \u00b7 since 1991",
+  "headline": [
+   "Tile, shingle,",
+   "flat roofs.",
+   "Fixed right."
+  ],
+  "lede": "Roof repairs, re-roofs, tile lift and relays and leak repairs across San Diego County, from a family-owned roofer working since 1991.",
+  "trust": "License #1058601 \u00b7 Family owned & operated",
+  "facts": [
+   [
+    "1991",
+    "Roofing since"
+   ],
+   [
+    "#1058601",
+    "C-39 roofing license"
+   ],
+   [
+    "Family",
+    "Owned and operated"
+   ],
+   [
+    "Direct",
+    "Talk straight to your project manager"
+   ]
+  ],
+  "svc_title": "Every kind of roof.",
+  "svc_lede": "Concrete and clay tile, asphalt shingle, modified bitumen, Decra panels and wood shake. Repairs or a full new roof.",
+  "services": [
+   [
+    "roof",
+    "Re-roofs & tear-offs",
+    "Old roof off, new roof on, in shingle, hot mop, Decra or shake."
+   ],
+   [
+    "drop",
+    "Leak repairs",
+    "Leaks tracked down and fixed on tile, shingle and flat roofs."
+   ],
+   [
+    "build",
+    "Lift & relays",
+    "Tiles lifted, new underlayment laid, and the same tile set back down."
+   ],
+   [
+    "tools",
+    "Fascia & sheathing",
+    "Damaged or aged wood replaced before it becomes a bigger problem."
+   ],
+   [
+    "slab",
+    "Flat roof coatings",
+    "Reflective, watertight coatings for flat roofs and balconies."
+   ]
+  ],
+  "cta_card": "Roof<br>leaking?",
+  "steps": [
+   [
+    "You call",
+    "Tell us what you're seeing: a leak, missing tiles, or an old roof."
+   ],
+   [
+    "We inspect",
+    "A look at the roof and a clear written price."
+   ],
+   [
+    "Roof done",
+    "Work finished by our own crew and the site cleaned up."
+   ]
+  ],
+  "big": "30+",
+  "big_label": "years roofing in San Diego County",
+  "area_title": "All of San Diego County.",
+  "area_lede": "Based in North County. Call to confirm your area.",
+  "towns": [
+   "Escondido",
+   "San Marcos",
+   "Vista",
+   "Valley Center",
+   "Poway",
+   "Oceanside",
+   "Carlsbad",
+   "San Diego"
+  ],
+  "final": "Need a roofer?",
+  "footer": "Davalos Roofing \u00b7 San Diego County \u00b7 License #1058601"
+ },
+ {
+  "slug": "pro-active-concrete",
+  "kind": "build",
+  "name": "Pro-Active Concrete, Inc.",
+  "short": "Pro-Active Concrete",
+  "accent": "#3a9a8c",
+  "accent_ink": "#ffffff",
+  "ghost": "CONCRETE",
+  "phone": "(619) 272-6812",
+  "email": "proactiveconcreteoffice@gmail.com",
+  "eyebrow": "El Cajon concrete contractor \u00b7 minority-owned",
+  "headline": [
+   "Driveways,",
+   "foundations,",
+   "retaining walls."
+  ],
+  "lede": "Residential, commercial and foundation concrete, plus hardscape and pool decks, from a minority-owned El Cajon contractor. Free estimates, in English or Spanish.",
+  "trust": "License #1027195 \u00b7 DIR #2000008327 \u00b7 El Cajon, CA",
+  "facts": [
+   [
+    "20+ yrs",
+    "Concrete experience"
+   ],
+   [
+    "#1027195",
+    "A + C-8 license"
+   ],
+   [
+    "EN / ES",
+    "English and Spanish"
+   ],
+   [
+    "Free",
+    "Estimates"
+   ]
+  ],
+  "svc_title": "Concrete, start to finish.",
+  "svc_lede": "From grading and demo to the final broom finish, one crew handles the whole job.",
+  "services": [
+   [
+    "slab",
+    "Residential concrete",
+    "Driveways, patios, sidewalks, stamped and decorative concrete."
+   ],
+   [
+    "building",
+    "Commercial concrete",
+    "New construction, repairs and multi-phase commercial projects."
+   ],
+   [
+    "frame",
+    "Foundations",
+    "Foundation installation and repair, and structural concrete support."
+   ],
+   [
+    "wall",
+    "Hardscape & walls",
+    "Retaining walls, block walls, concrete stairs, pavers and outdoor kitchens."
+   ],
+   [
+    "pool",
+    "Pool decks",
+    "Concrete pool deck installation and pool and spa renovation."
+   ]
+  ],
+  "cta_card": "Free<br>estimate.",
+  "steps": [
+   [
+    "Call or text",
+    "Send a few photos and tell us what you need poured."
+   ],
+   [
+    "Free estimate",
+    "A clear price with competitive numbers, before work starts."
+   ],
+   [
+    "We build it",
+    "Graded, formed, poured and finished."
+   ]
+  ],
+  "big": "20+",
+  "big_label": "years of concrete experience",
+  "area_title": "El Cajon and beyond.",
+  "area_lede": "Serving El Cajon and surrounding areas. Call to confirm your location.",
+  "towns": [
+   "El Cajon",
+   "Santee",
+   "Lakeside",
+   "La Mesa",
+   "Alpine",
+   "Spring Valley",
+   "San Diego",
+   "Poway"
+  ],
+  "final": "Ready to pour?",
+  "footer": "Pro-Active Concrete, Inc. \u00b7 El Cajon, CA \u00b7 License #1027195"
+ },
+ {
+  "slug": "ag-general-contracting",
+  "kind": "build",
+  "name": "A/G General Contracting & Painting",
+  "short": "A/G Contracting",
+  "accent": "#6c4fc4",
+  "accent_ink": "#ffffff",
+  "ghost": "A/G",
+  "phone": "(619) 585-1515",
+  "email": "aggeneralsdcontracting@gmail.com",
+  "eyebrow": "Licensed general contractor & painter \u00b7 20+ years",
+  "headline": [
+   "Remodels,",
+   "repairs & paint.",
+   "One call."
+  ],
+  "lede": "General building and painting from a licensed San Diego County contractor with an in-house team, over 20 years in business and about 90% of work from referrals.",
+  "trust": "Call Carl \u00b7 License B & C-33 #766513",
+  "facts": [
+   [
+    "20+ yrs",
+    "In business"
+   ],
+   [
+    "#766513",
+    "B and C-33 license"
+   ],
+   [
+    "90%",
+    "Work from referrals"
+   ],
+   [
+    "Insured",
+    "Workers' comp and liability"
+   ]
+  ],
+  "svc_title": "One crew for the whole house.",
+  "svc_lede": "Painting, remodels and repairs handled by an in-house team, so you aren't juggling five different trades.",
+  "services": [
+   [
+    "texture",
+    "Painting",
+    "Interior, exterior and commercial painting by a licensed C-33 painter."
+   ],
+   [
+    "build",
+    "Kitchen & bath remodels",
+    "Bathroom remodels, cabinets, countertops and fixtures."
+   ],
+   [
+    "slab",
+    "Concrete & flooring",
+    "Stamped and decorative concrete, flooring and carpet installation."
+   ],
+   [
+    "search",
+    "Realtor repairs",
+    "Inspection and termite report repairs that can be paid through escrow."
+   ],
+   [
+    "tools",
+    "Repairs & code fixes",
+    "Buyer-requested repairs and bringing issues up to code."
+   ]
+  ],
+  "cta_card": "Call<br>Carl.",
+  "steps": [
+   [
+    "You call",
+    "Tell Carl what the house needs, big or small."
+   ],
+   [
+    "Get a plan",
+    "A clear scope and price, with escrow payment for home sales."
+   ],
+   [
+    "Work done",
+    "Our in-house team does the job and cleans up."
+   ]
+  ],
+  "big": "90%",
+  "big_label": "of our work comes from referrals",
+  "area_title": "San Diego and beyond.",
+  "area_lede": "Based in San Diego County, with work in Los Angeles and Riverside too.",
+  "towns": [
+   "Chula Vista",
+   "San Diego",
+   "National City",
+   "Bonita",
+   "La Mesa",
+   "El Cajon",
+   "Los Angeles",
+   "Riverside"
+  ],
+  "final": "House need work?",
+  "footer": "A/G General Contracting & Painting INC. \u00b7 San Diego County \u00b7 License #766513"
+ }
+]
