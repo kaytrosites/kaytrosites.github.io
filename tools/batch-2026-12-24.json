@@ -1,0 +1,584 @@
+[
+ {
+  "slug": "sheetrock-man",
+  "kind": "drywall",
+  "name": "The Sheetrock Man",
+  "short": "The Sheetrock Man",
+  "accent": "#c2185b",
+  "accent_ink": "#ffffff",
+  "ghost": "DRYWALL",
+  "phone": "713-412-2700",
+  "email": "thesheetrockmanhouston@gmail.com",
+  "eyebrow": "Houston drywall & home repair · founded by Pete Brandes",
+  "headline": [
+   "Drywall and",
+   "home repairs",
+   "in Houston."
+  ],
+  "lede": "Drywall work plus the repairs that come with it: insulation, framing, flooring, plumbing, electrical and pressure washing, from one Houston crew.",
+  "trust": "Founded by Pete Brandes · Houston",
+  "facts": [
+   [
+    "Drywall",
+    "Hang, finish and repair"
+   ],
+   [
+    "7",
+    "Kinds of work, one call"
+   ],
+   [
+    "Houston",
+    "Local crew"
+   ],
+   [
+    "Quotes",
+    "Call or send a request"
+   ]
+  ],
+  "svc_title": "One call for the whole fix.",
+  "svc_lede": "A wall repair often turns into more. Framing, insulation, flooring and the trades behind the wall can all be handled together.",
+  "services": [
+   [
+    "drywall",
+    "Drywall",
+    "New sheetrock, patches and repairs, finished and ready for paint."
+   ],
+   [
+    "frame",
+    "Framing",
+    "Framing for repairs and remodels before the drywall goes up."
+   ],
+   [
+    "texture",
+    "Insulation",
+    "Insulation installed while the walls are open."
+   ],
+   [
+    "tools",
+    "Plumbing & electrical",
+    "Plumbing and electrical work done as part of the repair."
+   ],
+   [
+    "slab",
+    "Flooring & pressure washing",
+    "Flooring installs and pressure washing to finish the job."
+   ]
+  ],
+  "cta_card": "Wall<br>damage?",
+  "steps": [
+   [
+    "Call or send a request",
+    "Tell us what got damaged and where."
+   ],
+   [
+    "Get a quote",
+    "A clear price before work starts."
+   ],
+   [
+    "We fix it",
+    "Repaired, finished and cleaned up."
+   ]
+  ],
+  "big": "7",
+  "big_label": "kinds of home repair handled by one crew",
+  "area_title": "Based in Houston.",
+  "area_lede": "Serving Houston and nearby areas. Call to confirm your location.",
+  "towns": [
+   "Houston",
+   "Bellaire",
+   "Pasadena",
+   "Spring",
+   "Katy",
+   "Sugar Land",
+   "Humble",
+   "Cypress"
+  ],
+  "final": "Got a wall to fix?",
+  "footer": "The Sheetrock Man · Houston, TX"
+ },
+ {
+  "slug": "roof-wrks-mastery",
+  "kind": "build",
+  "name": "Roof Wrks Mastery",
+  "short": "Roof Wrks",
+  "accent": "#1d4e89",
+  "accent_ink": "#ffffff",
+  "ghost": "ROOFING",
+  "phone": "469.481.6978",
+  "email": "roofwrks@gmail.com",
+  "eyebrow": "Prosper, TX roofing contractor",
+  "headline": [
+   "Roofs, gutters",
+   "and skylights",
+   "in Prosper."
+  ],
+  "lede": "Roof replacement, rain gutter installation and skylight installation for homes in Prosper and North Texas. Free estimates.",
+  "trust": "Prosper, TX · Free estimates",
+  "facts": [
+   [
+    "Prosper",
+    "Based in"
+   ],
+   [
+    "3",
+    "Core services"
+   ],
+   [
+    "Free",
+    "Estimates"
+   ],
+   [
+    "Local",
+    "North Texas roofer"
+   ]
+  ],
+  "svc_title": "Everything on top of the house.",
+  "svc_lede": "A new roof, gutters that carry water away, and skylights that let light in, planned and managed as one project.",
+  "services": [
+   [
+    "roof",
+    "Roof replacement",
+    "Tear-off and a new roof, installed and cleaned up."
+   ],
+   [
+    "drop",
+    "Rain gutters",
+    "Gutter installation that moves water away from your home."
+   ],
+   [
+    "build",
+    "Skylights",
+    "Skylight installation, sealed into the roof."
+   ],
+   [
+    "tools",
+    "Project management",
+    "One team running the job from start to finish."
+   ],
+   [
+    "search",
+    "Free estimates",
+    "Get in touch to set up an estimate."
+   ]
+  ],
+  "cta_card": "Roof<br>project?",
+  "steps": [
+   [
+    "Call for an estimate",
+    "Tell us about your roof."
+   ],
+   [
+    "Get a clear price",
+    "Know the cost before work starts."
+   ],
+   [
+    "We do the work",
+    "Installed, inspected and cleaned up."
+   ]
+  ],
+  "big": "3",
+  "big_label": "services: roofs, gutters and skylights",
+  "area_title": "Based in Prosper.",
+  "area_lede": "Serving Prosper and nearby North Texas towns. Call to confirm your location.",
+  "towns": [
+   "Prosper",
+   "Frisco",
+   "Celina",
+   "McKinney",
+   "Little Elm",
+   "Allen",
+   "Aubrey",
+   "Plano"
+  ],
+  "final": "Need a new roof?",
+  "footer": "Roof Wrks Mastery · Prosper, TX"
+ },
+ {
+  "slug": "trueset-concrete",
+  "kind": "build",
+  "name": "TrueSet Concrete LLC",
+  "short": "TrueSet Concrete",
+  "accent": "#9e7c2f",
+  "accent_ink": "#ffffff",
+  "ghost": "CONCRETE",
+  "phone": "(210) 620-3044",
+  "email": "truesetconcrete25@gmail.com",
+  "eyebrow": "San Antonio concrete contractor",
+  "headline": [
+   "Foundations,",
+   "driveways,",
+   "patios, walks."
+  ],
+  "lede": "Foundations, driveways, sidewalks and patios poured and finished for homes in San Antonio.",
+  "trust": "TrueSet Concrete LLC · San Antonio",
+  "facts": [
+   [
+    "San Antonio",
+    "Based in"
+   ],
+   [
+    "4",
+    "Kinds of concrete work"
+   ],
+   [
+    "LLC",
+    "Local concrete company"
+   ],
+   [
+    "Estimates",
+    "Call or email to start"
+   ]
+  ],
+  "svc_title": "Concrete, poured right.",
+  "svc_lede": "From the slab a house sits on to the walk up to the door, formed, poured and finished to last.",
+  "services": [
+   [
+    "slab",
+    "Foundations",
+    "Slab foundations formed and poured to spec."
+   ],
+   [
+    "slab",
+    "Driveways",
+    "New driveways and replacements."
+   ],
+   [
+    "wall",
+    "Sidewalks",
+    "Walkways and sidewalks around your home."
+   ],
+   [
+    "build",
+    "Patios",
+    "Backyard patios for outdoor space."
+   ],
+   [
+    "search",
+    "Estimates",
+    "Send a request and get a price."
+   ]
+  ],
+  "cta_card": "Concrete<br>job?",
+  "steps": [
+   [
+    "Call or email",
+    "Tell us what you want poured."
+   ],
+   [
+    "Get an estimate",
+    "A clear price before forms go down."
+   ],
+   [
+    "We pour it",
+    "Formed, poured, finished, cleaned up."
+   ]
+  ],
+  "big": "4",
+  "big_label": "kinds of concrete work, one crew",
+  "area_title": "Based in San Antonio.",
+  "area_lede": "Serving San Antonio and nearby areas. Call to confirm your location.",
+  "towns": [
+   "San Antonio",
+   "Schertz",
+   "Converse",
+   "Live Oak",
+   "Universal City",
+   "Helotes",
+   "Boerne",
+   "New Braunfels"
+  ],
+  "final": "Got a concrete job?",
+  "footer": "TrueSet Concrete LLC · San Antonio, TX"
+ },
+ {
+  "slug": "wissing-construction",
+  "kind": "fence",
+  "name": "Wissing Construction",
+  "short": "Wissing",
+  "accent": "#2e7d32",
+  "accent_ink": "#ffffff",
+  "ghost": "FENCES",
+  "phone": "409-330-0849",
+  "email": "build@wissingconstruction.com",
+  "eyebrow": "Orange, TX fencing & construction",
+  "headline": [
+   "Fences,",
+   "remodels and",
+   "steel buildings."
+  ],
+  "lede": "Residential and commercial fencing, remodels, repairs and steel building construction in Orange and East Texas.",
+  "trust": "Orange, TX · East Texas",
+  "facts": [
+   [
+    "Fences",
+    "Residential & commercial"
+   ],
+   [
+    "Steel",
+    "Metal building construction"
+   ],
+   [
+    "Remodels",
+    "And repairs"
+   ],
+   [
+    "Free",
+    "Project estimates"
+   ]
+  ],
+  "svc_title": "Built to stand up.",
+  "svc_lede": "A fence around the yard, a remodel inside, or a steel building out back. One local crew.",
+  "services": [
+   [
+    "fence",
+    "Residential fencing",
+    "Fences for homes and yards."
+   ],
+   [
+    "gate",
+    "Commercial fencing",
+    "Fencing for businesses and properties."
+   ],
+   [
+    "iron",
+    "Steel buildings",
+    "Metal building construction."
+   ],
+   [
+    "build",
+    "Remodels",
+    "Remodeling work for homes."
+   ],
+   [
+    "tools",
+    "Repairs",
+    "Repairs to fences and buildings."
+   ]
+  ],
+  "cta_card": "Fence or<br>build?",
+  "steps": [
+   [
+    "Call for an estimate",
+    "Tell us what you want built."
+   ],
+   [
+    "Get a price",
+    "A clear quote before work starts."
+   ],
+   [
+    "We build it",
+    "Built, checked and cleaned up."
+   ]
+  ],
+  "big": "5",
+  "big_label": "kinds of work, from fences to steel buildings",
+  "area_title": "Based in Orange.",
+  "area_lede": "Serving Orange County and East Texas. Call to confirm your location.",
+  "towns": [
+   "Orange",
+   "West Orange",
+   "Bridge City",
+   "Vidor",
+   "Pinehurst",
+   "Orangefield",
+   "Mauriceville",
+   "Beaumont"
+  ],
+  "final": "Ready to build?",
+  "footer": "Wissing Construction · Orange, TX"
+ },
+ {
+  "slug": "tile-by-nature",
+  "kind": "build",
+  "name": "Tile by Nature",
+  "short": "Tile by Nature",
+  "accent": "#00838f",
+  "accent_ink": "#ffffff",
+  "ghost": "TILE",
+  "phone": "705-702-0383",
+  "email": "tilebynatureinfo@gmail.com",
+  "eyebrow": "Peterborough tile contractor · 20+ years",
+  "headline": [
+   "Tile work done",
+   "right, from",
+   "start to finish."
+  ],
+  "lede": "Tile installation, repairs and insurance work in Peterborough and the Kawarthas, from a team with more than 20 years of experience.",
+  "trust": "Peterborough, ON · 20+ years",
+  "facts": [
+   [
+    "20+",
+    "Years of experience"
+   ],
+   [
+    "Tile",
+    "Installs and repairs"
+   ],
+   [
+    "Insurance",
+    "Claim work"
+   ],
+   [
+    "Kawarthas",
+    "Local service area"
+   ]
+  ],
+  "svc_title": "Tile that lasts.",
+  "svc_lede": "Floors, walls and showers set straight and finished clean, from the first tile to the last line of grout.",
+  "services": [
+   [
+    "wall",
+    "Tile installation",
+    "Floors, walls and showers installed start to finish."
+   ],
+   [
+    "patch",
+    "Tile repairs",
+    "Cracked or loose tile replaced and matched."
+   ],
+   [
+    "drop",
+    "Insurance work",
+    "Tile repairs after water damage or other claims."
+   ],
+   [
+    "texture",
+    "Grout & finishing",
+    "Clean grout lines and sealed finishes."
+   ],
+   [
+    "search",
+    "Quotes",
+    "Call or email to talk about your project."
+   ]
+  ],
+  "cta_card": "Tile<br>project?",
+  "steps": [
+   [
+    "Call or email",
+    "Tell us about your space."
+   ],
+   [
+    "Get a quote",
+    "A clear price before we start."
+   ],
+   [
+    "We set it",
+    "Installed, grouted and cleaned up."
+   ]
+  ],
+  "big": "20+",
+  "big_label": "years of tile experience",
+  "area_title": "Based in Peterborough.",
+  "area_lede": "Serving Peterborough, Lakefield, Ennismore, Bridgenorth and the Kawarthas.",
+  "towns": [
+   "Peterborough",
+   "Lakefield",
+   "Ennismore",
+   "Bridgenorth",
+   "Millbrook",
+   "Keene",
+   "Norwood",
+   "Buckhorn"
+  ],
+  "final": "Got a tile job?",
+  "footer": "Tile by Nature · Peterborough, ON"
+ },
+ {
+  "slug": "hayes-roofing",
+  "kind": "build",
+  "name": "Hayes Roofing",
+  "short": "Hayes Roofing",
+  "accent": "#6d4c41",
+  "accent_ink": "#ffffff",
+  "ghost": "ROOFING",
+  "phone": "(971) 724-6943",
+  "email": "hayesroofingandrepair@outlook.com",
+  "eyebrow": "Forest Grove roofing · CCB #216546",
+  "headline": [
+   "Roofing for",
+   "Forest Grove",
+   "and beyond."
+  ],
+  "lede": "Roofing and roof repair around Forest Grove and Washington County from a roofer with over 20 years of experience. Call for a free bid.",
+  "trust": "CCB #216546 · Forest Grove, OR",
+  "facts": [
+   [
+    "20+",
+    "Years of experience"
+   ],
+   [
+    "#216546",
+    "Oregon CCB number"
+   ],
+   [
+    "Free",
+    "Bids"
+   ],
+   [
+    "Local",
+    "Forest Grove based"
+   ]
+  ],
+  "svc_title": "Roofs that keep the rain out.",
+  "svc_lede": "New roofs, repairs and the details in between, for homes around Forest Grove.",
+  "services": [
+   [
+    "roof",
+    "New roofs",
+    "Complete roof installs and replacements."
+   ],
+   [
+    "patch",
+    "Roof repairs",
+    "Leaks and damaged areas found and fixed."
+   ],
+   [
+    "build",
+    "Homes",
+    "Roofing for houses around Washington County."
+   ],
+   [
+    "drop",
+    "Leak checks",
+    "Find where the water is getting in."
+   ],
+   [
+    "search",
+    "Free bids",
+    "Call or email for a free bid."
+   ]
+  ],
+  "cta_card": "Roof<br>leaking?",
+  "steps": [
+   [
+    "Call or email",
+    "Tell us about your roof."
+   ],
+   [
+    "Get a free bid",
+    "A clear price before work starts."
+   ],
+   [
+    "We do the work",
+    "Installed and cleaned up."
+   ]
+  ],
+  "big": "20+",
+  "big_label": "years of roofing experience",
+  "area_title": "Based in Forest Grove.",
+  "area_lede": "Serving Forest Grove and nearby Washington County towns. Call to confirm your location.",
+  "towns": [
+   "Forest Grove",
+   "Cornelius",
+   "Hillsboro",
+   "Banks",
+   "Gaston",
+   "Aloha",
+   "Beaverton",
+   "North Plains"
+  ],
+  "final": "Need a roofer?",
+  "footer": "Hayes Roofing · Forest Grove, OR · CCB #216546"
+ }
+]
